@@ -42,7 +42,7 @@ W odpisie jest rok 1553. Szlachta z czterech wsi przyszła w Gdańsku do kró
 
 Opis wsi z zapisków księdza Borka i początek królewskiego dokumentu. Są w nim „Joannes Passentka, Pask ac Swientek”. [2](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
 
-Ksiądz Bork zapisał też, że nazwa wsi pochodzi od „obfitych łąk i pastwisk”. A młyn postawili razem wszyscy właściciele. Proboszczowi młyn nie dawał nic oprócz kolędy. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) W 1753 roku Łąkie miało 245 mieszkańców. To więcej niż Borzyszkowy, [Brzeźno](https://adamzorib.github.io/brzezno/) czy Borowy Młyn. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
+Ksiądz Bork zapisał też, że nazwa wsi pochodzi od „obfitych łąk i pastwisk”. A młyn postawili razem wszyscy właściciele. Proboszczowi młyn nie dawał nic oprócz kolędy. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) W 1753 roku Łąkie miało 245 mieszkańców. To więcej niż Borzyszkowy, Brzeźno czy Borowy Młyn. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
 
 ### Jedenaście kawałków
 
@@ -118,6 +118,8 @@ A przecież cztery lata później językoznawca Friedrich Lorentz wydał dług�
 
 W książce ze spisem jest też wycena ziemi do podatku. Hektar w Łąkiem miał dawać średnio 1 markę i 20 fenigów czystego dochodu. W [Mosinach](https://adamzorib.github.io/mosiny/) pod Człuchowem prawie osiem marek. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Krzyżacy mieli rację. Niektórzy sąsiedzi mieli jeszcze gorzej: w Lipnicy było to 80 fenigów. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
+Na Gochach żartowano z takiej ziemi. Mówiono, że zając nie schowa się tam nawet w dojrzałym zbożu, bo zawsze widać mu uszy. Lepiej rosła gryka, ale i ona, jak mawiał stary młynarz Bielawa z Chamer Młyna, dobrze udaje się tylko co siódmy rok. Z kaszy, ziemniaków, boczku i cebuli robiono kiszkę kaszubską. Od 2006 roku jest na liście produktów tradycyjnych. [56](https://www.gov.pl/web/rolnictwo/kiszka-kaszubska-cziszka-kaszebska)
+
 ### Bajka z Łąkiego
 
 Opowiadał ją 32-letni gospodarz. Jego nazwiska Lorentz nie podał. To bajka o starym żołnierzu w podartym surducie i dziurawych butach. Podstępem wyciąga pieniądze od Żyda, a do króla idzie w jego pożyczonym surducie i na jego koniu. „Chodź tylko, żeby pan król nie czekał za długo”, pogania go poszkodowany. Król wierzy żołnierzowi. Żołnierz zostaje u niego i służy mu wiele lat. [20](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
@@ -146,7 +148,7 @@ W 1920 roku Łąkie znalazło się w Polsce. Zaraz potem wieś pokłóciła s
 
 29 sierpnia 1920 roku o czwartej po południu siedemnastu radnych wybierało sołtysa. Każdy na uboczu pisał nazwisko na kartce i wkładał ją do koperty. Kapiszka dostał dziesięć głosów, czyli wygrał. Dotychczasowy sołtys, Józef Ginter, nie dostał żadnego. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
 
-Wójt Augustyn Kiedrowski z Brzeźna napisał jednak do starosty, że Kapiszka „nie potrafi nawet dobrze pisać po polsku”. Ginter rządził wsią 28 lat, i to „sumiennie i dobrze”. Starosta posłuchał wójta i mianował Gintra. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
+Wójt Augustyn Kiedrowski z [Brzeźna](https://adamzorib.github.io/brzezno-szlacheckie/#wojt1920) napisał jednak do starosty, że Kapiszka „nie potrafi nawet dobrze pisać po polsku”. Ginter rządził wsią 28 lat, i to „sumiennie i dobrze”. Starosta posłuchał wójta i mianował Gintra. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
 
 ### Protest
 
@@ -307,6 +309,8 @@ W 2006 roku mieszkańcy odnowili pomnik ze swoich składek. Dopisali tych, kt�
 ### Dziś
 
 W 2021 roku w Łąkiem mieszkało 412 osób. [42](https://www.polskawliczbach.pl/wies_Lakie_lipnica_pomorskie) W 1910 roku było ich ponad dwa razy więcej. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Wieś ma teraz własny kościół. [51](https://www.openstreetmap.org/#map=14/54.0286/17.2917) W 2002 roku Cichosz pisał, że zbudowano go niedawno. Budował go syn człowieka, który mieszkał w Łąkiem i długo był kościelnym w Borzyszkowach. Szkoła była już wtedy nieczynna. Dzieci dojeżdżały do Brzeźna. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/)
+
+Powiatowy wykaz zabytków z lat 2023–2026 wymienia w Łąkiem trzy stare chałupy, dwa domy i stodołę. [55](https://powiatbytowski.pl/files/file_add/download/236_program-opieki-nad-zabytkami-2023-2026.pdf)
 
 ### Czego nie wiemy
 
@@ -527,7 +531,7 @@ Na drodze do tej wsi żołnierze zatrzymali w 1921 roku dwie przemycane świni
 
 Stąd jest zdjęcie na górze strony. [52](https://commons.wikimedia.org/wiki/File:Ma%C5%82y_zbiornik_wodny_w_pobli%C5%BCu_wsi_Brze%C5%BAno_Szlacheckie_-_panoramio.jpg)
 
-**Kroniki okolicy** [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Starzno](https://adamzorib.github.io/starzno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Koczała](https://adamzorib.github.io/koczala/) · [Żychce](https://adamzorib.github.io/zychce/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Starzno](https://adamzorib.github.io/starzno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Koczała](https://adamzorib.github.io/koczala/) · [Żychce](https://adamzorib.github.io/zychce/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Lonken na mapie z 1939 roku
 
@@ -732,6 +736,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 54. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
+
+55. [Program opieki nad zabytkami powiatu bytowskiego na lata 2023–2026](https://powiatbytowski.pl/files/file_add/download/236_program-opieki-nad-zabytkami-2023-2026.pdf) · PL  
+   Wykaz zabytków gminy Lipnica: chałupy, stodoły, piwnice, młyny, kościoły i cmentarze. — Sprawdzono ze źródłem · XII 2026
+
+56. [Lista produktów tradycyjnych, „Kiszka kaszubska”, Ministerstwo Rolnictwa i Rozwoju Wsi](https://www.gov.pl/web/rolnictwo/kiszka-kaszubska-cziszka-kaszebska) · PL  
+   Wpis z 28 II 2006. Potrawa z Gochów, powiedzenia o zającu i gryce. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 

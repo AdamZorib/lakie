@@ -1,6 +1,6 @@
 # Łąkie · Lonken
 
-Kronika wsi, gmina Lipnica, powiat bytowski. Wydanie pierwsze z 24 grudnia 2026 r.
+Kronika wsi, gmina Lipnica, powiat bytowski. Wydanie pierwsze z 25 grudnia 2026 r.
 
 ## Czytanie
 
