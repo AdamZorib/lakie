@@ -170,7 +170,7 @@ Ginter jeszcze w czerwcu prosił o zaległą pensję. Nowy sołtys odpowiadał
 
 ## 1921–1939 · Zielona granica, masło i pomnik
 
-Granica z Niemcami biegła niecałe dwa i pół kilometra na północ od wsi. [50](https://igrek.amzp.pl/TK25_1969) W 1921 roku Łąkie miało 720 mieszkańców i 84 domy. [37](https://archive.org/details/skorowidzmiejsco11pola)
+Granica z Niemcami biegła niecałe dwa i pół kilometra na północ od wsi. [50](http://igrek.amzp.pl/TK25_1969) W 1921 roku Łąkie miało 720 mieszkańców i 84 domy. [37](https://archive.org/details/skorowidzmiejsco11pola)
 
 ### Worek wełny
 
@@ -298,7 +298,7 @@ Po wojnie granica przesunęła się daleko na zachód. Łąkie przestało być w
 
 Zaraz po Bożym Narodzeniu 2001 roku o osadach napisała gazeta. W Betlejem od trzydziestu lat nikt nie mieszkał. Zostały ruiny. W Jeruzalem z pięciu gospodarstw były już tylko dwa. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783)
 
-Mieszkańcy nie lubili tej nazwy. Woleli mówić, że mieszkają na Wybudowaniu w Łąkiem. Jedna opowieść mówiła, że ktoś zobaczył kiedyś w śniegu paśnik dla zwierząt i pomyślał o stajence. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783) Obie nazwy, zapisane po polsku, są już na mapie z 1939 roku. [50](https://igrek.amzp.pl/TK25_1969)
+Mieszkańcy nie lubili tej nazwy. Woleli mówić, że mieszkają na Wybudowaniu w Łąkiem. Jedna opowieść mówiła, że ktoś zobaczył kiedyś w śniegu paśnik dla zwierząt i pomyślał o stajence. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783) Obie nazwy, zapisane po polsku, są już na mapie z 1939 roku. [50](http://igrek.amzp.pl/TK25_1969)
 
 ### Nowy kamień
 
@@ -535,11 +535,11 @@ Idziemy od dawnej granicy, przez wieś, do Jeruzalem i Betlejem. Część miejs
 
 ### Granica (C 134)
 
-Tu droga dochodziła do granicy z Niemcami. Słupek miał numer C 134. [50](https://igrek.amzp.pl/TK25_1969)
+Tu droga dochodziła do granicy z Niemcami. Słupek miał numer C 134. [50](http://igrek.amzp.pl/TK25_1969)
 
 ### Tebowizna (Gut Lonken)
 
-Mapa ma tu dwa podpisy. Wyżej „Gut Lonken”, czyli majątek Łąkie, a zaraz pod nim „Tebowizna”. [50](https://igrek.amzp.pl/TK25_1969) Druga nazwa została do dziś. [51](https://www.openstreetmap.org/#map=14/54.0286/17.2917)
+Mapa ma tu dwa podpisy. Wyżej „Gut Lonken”, czyli majątek Łąkie, a zaraz pod nim „Tebowizna”. [50](http://igrek.amzp.pl/TK25_1969) Druga nazwa została do dziś. [51](https://www.openstreetmap.org/#map=14/54.0286/17.2917)
 
 ### Młyn (Lonkenmühle)
 
@@ -551,11 +551,11 @@ Stoi od 1926 roku. Obok rosły brzozy, po jednej za każdego poległego. [30](h
 
 ### Jezioro Wiejskie (Gr. Dorfsee)
 
-Duże jezioro tuż przy wsi. [50](https://igrek.amzp.pl/TK25_1969) [51](https://www.openstreetmap.org/#map=14/54.0286/17.2917)
+Duże jezioro tuż przy wsi. [50](http://igrek.amzp.pl/TK25_1969) [51](https://www.openstreetmap.org/#map=14/54.0286/17.2917)
 
 ### Jeruzalem i Betlejem (Jeruzalem)
 
-Betlejem leżało zaraz za Jeruzalem, trochę dalej na południe. W 2001 roku były tam tylko ruiny. [50](https://igrek.amzp.pl/TK25_1969) [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783)
+Betlejem leżało zaraz za Jeruzalem, trochę dalej na południe. W 2001 roku były tam tylko ruiny. [50](http://igrek.amzp.pl/TK25_1969) [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783)
 
 ## Lonken, Kreis Schlochau
 
@@ -718,7 +718,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 49. [Documenta Capitaneatus Slochoviensis, wyd. P. Panske, Toruń 1935](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
    Nr 4, s. 4–5: 18 XII 1492, przywilej dla młyna braci Roggenbucke. Lista ośmiu wsi, które muszą tam mleć zboże, wśród nich Łąkie. — Odczyt ze skanu · XII 2026
 
-50. [Meßtischblatt 1∶25 000, arkusz 1969 Kremerbruch, 1939](https://igrek.amzp.pl/TK25_1969) · MAPA  
+50. [Meßtischblatt 1∶25 000, arkusz 1969 Kremerbruch, 1939](http://igrek.amzp.pl/TK25_1969) · MAPA  
    Wieś, jeziora, młyn, dwór, Tebowizna, Rokitniki, Jeruzalem i Betlejem, linia granicy ze słupkami od C 129 do C 146. Mapa okolicy jest złożona z tego arkusza i z arkuszy 1970 Borczyskowo (1940), 2069 Eisenbrück (1940) i 2070 Liepnitz (1944). — Sprawdzono ze źródłem · XII 2026
 
 51. [OpenStreetMap, mapa Łąkiego i okolicy](https://www.openstreetmap.org/#map=14/54.0286/17.2917) · MAPA  
