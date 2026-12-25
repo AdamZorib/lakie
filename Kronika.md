@@ -30,7 +30,7 @@ W 1570 roku zapisano, kto płaci tu podatek. Lista jest długa. Są na niej Ł
 
 Łacińska lista właścicieli części wsi. Przy każdym jest liczba łanów i kwota. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n254/mode/1up)
 
-We wsi był też kowal i dwóch [ogrodników](https://adamzorib.github.io/czarne/slownik.html#ogrodnik). Razem zebrano 32 floreny i 27 groszy. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n254/mode/1up)
+We wsi był też kowal i dwóch [ogrodników](https://adamzorib.github.io/czarne/slownik.html#gbur). Razem zebrano 32 floreny i 27 groszy. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n254/mode/1up)
 
 ### Papier na plebanii
 
@@ -527,7 +527,7 @@ Na drodze do tej wsi żołnierze zatrzymali w 1921 roku dwie przemycane świni
 
 Stąd jest zdjęcie na górze strony. [52](https://commons.wikimedia.org/wiki/File:Ma%C5%82y_zbiornik_wodny_w_pobli%C5%BCu_wsi_Brze%C5%BAno_Szlacheckie_-_panoramio.jpg)
 
-**Kroniki okolicy** [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Starzno](https://adamzorib.github.io/starzno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Koczała](https://adamzorib.github.io/koczala/) · [Żychce](https://adamzorib.github.io/zychce/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Starzno](https://adamzorib.github.io/starzno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Koczała](https://adamzorib.github.io/koczala/) · [Żychce](https://adamzorib.github.io/zychce/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Lonken na mapie z 1939 roku
 
