@@ -72,7 +72,7 @@ Kim były te osoby, nie wiemy. Gazeta nie podała też nazwiska nauczyciela ani 
 
 August Petrow miał w Łąkiem majątek i długi. W 1865 roku sąd w [Człuchowie](https://adamzorib.github.io/czluchow/) wystawił jego ziemię na licytację. [10](https://www.digitale-sammlungen.de/de/view/bsb10486488?page=551) Petrow szukał kupca w Berlinie. Wdowa Schulz chciała oddać za majątek swoje domy w mieście. W jej imieniu działał stolarz Kukahn. Dobrał sobie chłopa Bußa, bo ten miał trochę pieniędzy. Petrow zapewniał, że majątek jest w najlepszym stanie i niczego w nim nie brakuje. Buß wpłacił na majątek 3500 talarów i pojechał z Kukahnem go przejąć. [11](https://www.digitale-sammlungen.de/de/view/bsb10491241?page=343)
 
-Na miejscu stanęli zdumieni. Cały inwentarz to była „jedna chuda świnia i trochę słomy”. Z domu ktoś wyjął i sprzedał nawet drzwi i okna. Na majątku ciążyło 34 tysiące talarów długu, a sprzedaż z licytacji była już wyznaczona. Majątek poszedł później za 12 tysięcy talarów. Dwa sądy unieważniły umowę z Petrowem. [11](https://www.digitale-sammlungen.de/de/view/bsb10491241?page=343)
+Na miejscu stanęli zdumieni. Cały inwentarz to była „jedna chuda świnia i trochę słomy”. Z domu ktoś wyjął i sprzedał nawet drzwi i okna. Na majątku ciążyło 34 tysiące talarów długu, a sprzedaż z licytacji była już wyznaczona. Majątek poszedł później za 12 tysięcy talarów. Buß i Kukahn poszli do sądu, żeby unieważnić umowę z Petrowem. Wygrali w dwóch instancjach. [11](https://www.digitale-sammlungen.de/de/view/bsb10491241?page=343)
 
 ![„in einem mageren Schweine”](assets/proces-1868.webp)
 
@@ -256,7 +256,7 @@ Na pomniku w Łąkiem jest 39 nazwisk z drugiej wojny. To więcej niż z pier
 
 ### Most o dziewiątej
 
-Strażnik graniczny z Łąkiego, Alojzy Kwasucki, umiał obchodzić się z materiałem wybuchowym. Miał jedno zadanie. Gdyby zaczęła się wojna, trzeba było wysadzić most w Upiłce. 1 września 1939 roku, około dziewiątej rano, most wyleciał w powietrze. [39](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-lakie/alojzy-kwasucki)
+Strażnik graniczny z placówki w Łąkiem, Alojzy Kwasucki, umiał obchodzić się z materiałem wybuchowym. Miał jedno zadanie. Gdyby zaczęła się wojna, trzeba było wysadzić most w Upiłce. 1 września 1939 roku, około dziewiątej rano, most wyleciał w powietrze. [39](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-lakie/alojzy-kwasucki)
 
 Potem Kwasucki szedł z żołnierzami na wschód. Niemcy strzelali. Schował się w krzakach i wyszedł dopiero około północy. W jakiejś chłopskiej chacie dostał jeść. Następnego dnia złapał go niemiecki patrol. Mówił płynnie po niemiecku, więc go puścili. Przeżył wojnę. [39](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-lakie/alojzy-kwasucki)
 
@@ -276,7 +276,7 @@ Koniec wojny nie zakończył umierania. Antoni Lemańczyk i Edmund Myszka zmarl
 
 Antoni Lemańczyk podpisał w 1920 roku protest przeciw sołtysowi. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf) W 1926 roku pomagał stawiać pomnik poległym. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) Sześć lat później spłonęły mu dom, chlew i stodoła. [36](https://archive.org/details/kpbc.umk.pl.publikacja32103_191275) W 1946 roku zmarł na zesłaniu na Uralu. Jego nazwisko jest dziś na tym samym pomniku. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
 
-Że za każdym razem chodzi o jednego człowieka, to nasz wniosek. Teofil Cichosz znał we wsi jednego Antoniego Lemańczyka. Pisze jednak, że zaginął on w czasie frontu, w 1945 roku. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/)
+Że za każdym razem chodzi o jednego człowieka, to nasz wniosek. Teofil Cichosz wspomina Antoniego Lemańczyka, sąsiada Ollików. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/) W 1932 roku ogień przeszedł od Lemańczyka właśnie na zagrodę Olika. [36](https://archive.org/details/kpbc.umk.pl.publikacja32103_191275) Cichosz pisze jednak, że Lemańczyk zaginął w czasie frontu, w 1945 roku. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/)
 
 ## Od 1945 · Nie chcą mieszkać w Jeruzalem
 
@@ -302,7 +302,7 @@ Mieszkańcy nie lubili tej nazwy. Woleli mówić, że mieszkają na Wybudowaniu 
 
 ### Nowy kamień
 
-W 2006 roku mieszkańcy odnowili pomnik ze swoich składek. Dopisali tych, którzy zginęli w drugiej wojnie. Odsłonięto go 11 listopada. Przyniesiono też stary sztandar wojaków z Borzyszków. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) Najpewniej to z nim szli przez wieś w lipcu 1926 roku. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470) W niszy znowu stoi Matka Boska. Brzóz już nie ma. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
+W 2006 roku mieszkańcy odnowili pomnik ze swoich składek. Dopisali tych, którzy zginęli w drugiej wojnie. Odsłonięto go 11 listopada. Przyniesiono też stary sztandar wojaków z Borzyszków. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) Najpewniej to z nim wojacy szli przez wieś w lipcu 1926 roku. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470) W niszy znowu stoi Matka Boska. Brzóz już nie ma. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
 
 ### Dziś
 
@@ -471,7 +471,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **August i Bronisław Rutzowie** — zabici przez Niemców w 1944 roku
 
-**Antoni Lemańczyk** — gospodarz, budował pomnik w 1926 roku, zmarł na Uralu w 1946 roku
+**Antoni Lemańczyk** — gospodarz, budował pomnik w 1926 roku, najpewniej ten sam zmarł na Uralu w 1946 roku
 
 **Edmund Myszka** — zmarł na Uralu w 1946 roku
 
@@ -641,10 +641,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 158–159 (obrazy 174–175), nr 51: 838 osób, 98 domów. — Odczyt ze skanu · XII 2026
 
 24. [Gemeindelexikon für das Königreich Preußen, zeszyt II, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
-   S. 112–113, nr 52: 812 osób, 99 domów; język i wyznanie; Lonkenermühle i Scharfenstein. — Odczyt ze skanu · XII 2026
+   S. 112–113, nr 52: 812 osób, 99 domów; język i wyznanie; Lonkenermühle i Scharfenstein. Nr 69: Prondzonna, 393 osoby z językiem polskim. — Odczyt ze skanu · XII 2026
 
 25. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
-   S. 54–55 (obrazy n63–n64), nr 52: 865 osób, 739 z językiem polskim, kaszubskiego nie zapisano. — Odczyt ze skanu · XII 2026
+   S. 54–55 (obrazy n63–n64), nr 52: 865 osób, 739 z językiem polskim, kaszubskiego nie zapisano. Nr 69: Prondzonna, 414 osób z językiem kaszubskim, polskiego nie zapisano. — Odczyt ze skanu · XII 2026
 
 26. [Słownik geograficzny Królestwa Polskiego, t. V, 1884](https://archive.org/details/slownik-5) · PL  
    S. 634–635, hasła Łąki 2) i jezioro Łąki: szlachecka wieś nad jeziorem, 69 domów, 542 katolików, 119 ewangelików; przywilej z 1354 przypisany tej wsi (Panske: Łękinia). — Tekst rozpoznany maszynowo · XII 2026
@@ -677,7 +677,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Spłonął dom Antoniego Rekowskiego, w którym mieszkali robotnicy — Tekst rozpoznany maszynowo · XII 2026
 
 36. [Dzień Bydgoski, nr 103, maj 1932, „Wielki pożar w Łąkiem”](https://archive.org/details/kpbc.umk.pl.publikacja32103_191275) · PL  
-   1 maja 1932: spłonęły zagrody Lemańczyka, Olika i Tandeckich, szkoda około 50–60 tysięcy zł — Tekst rozpoznany maszynowo · XII 2026
+   1 maja 1932: spłonęły zagrody Lemańczyka, Olika i Tandeckich, szkoda około 50–60 tysięcy zł — Odczyt ze skanu · XII 2026
 
 37. [Skorowidz miejscowości Rzeczypospolitej Polskiej, t. XI, Województwo pomorskie (spis z 30 września 1921)](https://archive.org/details/skorowidzmiejsco11pola) · PL  
    Powiat Chojnice, gmina nr 47 Łąkie (obraz n25): 720 osób, 84 domy, wyznanie, narodowość — Odczyt ze skanu · XII 2026
