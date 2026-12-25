@@ -108,6 +108,12 @@ W 1887 roku szkoła miała dwie klasy, wspólne dla katolików i ewangelików
 
 Szesnaście lat wcześniej, w spisie z 1871 roku, zapisano też, kto umie czytać i pisać. Wśród ludzi powyżej dziesięciu lat umiało 77 osób. Nie umiało 458. [21](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502)
 
+### Chleb w kolorze torfu
+
+W 1889 roku Richard Schultz, kandydat na nauczyciela, spisywał rośliny powiatu. Wysłało go towarzystwo botaniczne z Królewca. W Łąkiem przyjął go dziedzic Puttkamer. Schultz dziękował mu potem publicznie za bardzo miłą gościnę. [57](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
+
+Nie patrzył tylko na kwiaty. Zapisał, że ziemia w powiecie jest licha i wiele pól musi po kilka lat odpoczywać. Szczególnie dużo sadzono ziemniaków. Suszono je, mielono i mieszano z mąką. Na pięć części ziemniaków dawano jedną część mąki. Chleb z tego ciasta miał kolor torfu. [57](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
+
 ### Rubryka z zerem
 
 W 1910 roku urzędnicy pytali o język. Polski podało 739 osób, niemiecki 125. W rubryce „kaszubski” jest zero. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W sąsiedniej Prądzonie było odwrotnie: 414 osób podało kaszubski, a polskiego nikt. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Pięć lat wcześniej zapisano tam 393 osoby z językiem polskim. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Ludzie nie zmienili mowy w pięć lat. Dużo zależało więc pewnie od tego, kto i jak pytał.
@@ -354,6 +360,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — Dwie klasy i dwaj nauczyciele. [16](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
 
+**1889** — Botanik Schultz w gościnie u dziedzica Puttkamera. [57](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
+
 **4 VII 1913** — Antonina Szada-Borzyszkowska ratuje tonącego chłopca. [17](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_218_168464/page/n5/mode/1up)
 
 **1914** — Friedrich Lorentz drukuje bajkę z Łąkiego. [20](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
@@ -444,6 +452,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Juliusz (Julius von) Kiedrowski** — nauczyciel, uczył około 50 lat, pochowany w 1924 roku
 
 **Eduard Pätsch** — nauczyciel, 1887 rok
+
+**Puttkamer** — dziedzic, 1889 rok
 
 **Antonina Szada-Borzyszkowska** — uratowała chłopca w 1913 roku
 
@@ -742,6 +752,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 56. [Lista produktów tradycyjnych, „Kiszka kaszubska”, Ministerstwo Rolnictwa i Rozwoju Wsi](https://www.gov.pl/web/rolnictwo/kiszka-kaszubska-cziszka-kaszebska) · PL  
    Wpis z 28 II 2006. Potrawa z Gochów, powiedzenia o zającu i gryce. — Sprawdzono ze źródłem · XII 2026
+
+57. [R. Schultz, Bericht über die botanische Erforschung des Kreises Schlochau, w: Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg 31, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174) · DE  
+   S. 6 (obraz 174): gleby, uprawy i chleb z ziemniaków w powiecie. S. 9 (obraz 177): podziękowanie dla dziedzica Puttkamera, „Adl. Lonken”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
