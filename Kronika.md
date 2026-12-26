@@ -116,6 +116,8 @@ Posłowie z komisji nie byli zgodni. Jedni mówili, że powiat miastecki dosta�
 
 W 1885 roku mistrz rybacki z Łąkiego, Anton Lietz, stanął przed sądem w Chojnicach. Przysiągł nieprawdę, choć nieumyślnie. Dostał dziewięć miesięcy więzienia. [15](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr137/page/n2/mode/1up) O co był spór, gazeta nie napisała.
 
+Dwa lata wcześniej urząd załatwiał inną sprawę o ryby. Ktoś miał prawo łowić w jeziorze, które należało do Łąkiego. Po niemiecku nazwano je Piaschen-See. To prawo miało wygasnąć w zamian za odszkodowanie. [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VJAE6OUII672ELT3X44KHRG4CFQ562K5?issuepage=6) Czyje było i co za nie dano, nie wiemy.
+
 ### Dwaj nauczyciele
 
 W 1887 roku szkoła miała dwie klasy, wspólne dla katolików i ewangelików. Uczyli Julius von Kiedrowski, katolik, i Eduard Pätsch, ewangelik. [16](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
@@ -282,7 +284,7 @@ Po polsku: reszty gmin Brzeźno Szlacheckie i Łąkie. Kawałek ustawy, która 
 
 ### Wzór nauczyciela
 
-20 lutego 1924 roku pochowano w Borzyszkowach Juliusza Kiedrowskiego. Uczył w Łąkiem około pięćdziesięciu lat. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1924_051) To ten sam Kiedrowski, który jest w spisie szkół z 1887 roku. [16](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) Po 1920 roku prawie wszyscy nauczyciele z okolicy wyjechali do Niemiec. On został. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1924_051)
+20 lutego 1924 roku pochowano w Borzyszkowach Juliusza Kiedrowskiego. Uczył w Łąkiem około pięćdziesięciu lat. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1924_051) To ten sam Kiedrowski, który jest w spisie szkół z 1887 roku. [16](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) W styczniu 1912 roku nauczyciel von Kiedrowski z Łąkiego, najpewniej on, dostał od króla Prus odznaczenie. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OHUBIAWDZNR2W3DPO5OH22OFNJRUFG2G?issuepage=10) Po 1920 roku prawie wszyscy nauczyciele z okolicy wyjechali do Niemiec. On został. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1924_051)
 
 W każdą niedzielę, w największy upał i w zimową niepogodę, ludzie widzieli, jak idzie pieszo do kościoła w Borzyszkowach. Gazeta zatytułowała wspomnienie o nim „Wzór nauczyciela”. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1924_051)
 
@@ -341,6 +343,10 @@ Na co dzień używano więc przydomków: Mocny, Dworski, Szulta, Steiner. [48](h
 Cichosz pamiętał też domek kowala przy jeziorze. Mieszkali w nim ludzie, którzy nie mieli własnego domu. Tuż przed wojną było ich czworo. Karmili ich wszyscy gospodarze po kolei. Listę układał sołtys. Szła od sąsiada do sąsiada. [47](https://web.archive.org/web/20090228125110/http://www.najigoche.kaszuby.pl:80/artykul/artykul=489,szlacheckie-lakie-czesc-i/)
 
 Matka wysyłała Teofila z obiadem i z jedzeniem na kolację i śniadanie. Gdyby ktoś zapomniał o swoim dniu, „musieliby oni cały dzień pościć”. [47](https://web.archive.org/web/20090228125110/http://www.najigoche.kaszuby.pl:80/artykul/artykul=489,szlacheckie-lakie-czesc-i/)
+
+### Siedem strzałów w górę
+
+20 kwietnia 1938 roku tuż przed siódmą wieczorem strażnicy z Łąkiego strzelali siedem razy, w górę. Zatrzymali około 34 robotników z sąsiednich wsi. Wracali z Niemiec, gdzie zarabiali przy wiosennych pracach w polu. Kary zabrały im większość zarobku. [90](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/czeslaw-chludzinski) Więcej jest w kronice [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/).
 
 ### Cukierki
 
@@ -468,6 +474,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1876** — Prośba o przeniesienie Łąkiego do powiatu miasteckiego. [60](https://www.digitale-sammlungen.de/de/view/bsb11327885?page=1251)
 
+**IX 1883** — Gazeta podaje sprawę o prawo do połowu ryb. [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VJAE6OUII672ELT3X44KHRG4CFQ562K5?issuepage=6)
+
 **VI 1885** — Mistrz rybacki Lietz skazany w Chojnicach. [15](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr137/page/n2/mode/1up)
 
 **1887** — Dwie klasy i dwaj nauczyciele. [16](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
@@ -483,6 +491,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 VI 1900** — Po święcie strzelców żydowski pomocnik sklepowy zostaje raniony nożem. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_232_260910/page/n4)
 
 **5 XI 1906** — Wybucha strajk szkolny, najpewniej w tym Łąkiem. [74](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf)
+
+**I 1912** — Nauczyciel von Kiedrowski dostaje odznaczenie. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OHUBIAWDZNR2W3DPO5OH22OFNJRUFG2G?issuepage=10)
 
 **4 VII 1913** — Antonina Szada-Borzyszkowska ratuje tonącego chłopca. [17](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_218_168464/page/n5/mode/1up)
 
@@ -519,6 +529,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 V 1932** — Płoną zagrody Lemańczyka, Olika i Tandeckich. [36](https://archive.org/details/kpbc.umk.pl.publikacja32103_191275)
 
 **22 V 1932** — Pożar u Hapków. [45](https://polona.pl/preview/ff067a3c-67a4-4b48-8b76-a7bccc4e44c5)
+
+**20 IV 1938** — Strażnicy z Łąkiego zatrzymują około 34 robotników. [90](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/czeslaw-chludzinski)
 
 **IX 1938** — Pismo straży granicznej o karczmarzu przemytniku. [44](https://polona.pl/preview/c3d647f9-202c-4feb-bd0b-7398329e9b0f)
 
@@ -981,6 +993,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Deutsche Tageszeitung, 2 IV 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPU4NSQFC5AKXLEMOJFXN4Z4QTIHL423?issuepage=9) · DE  
    S. 9: pożar zagrody Glinieckiego w Borzyszkowach. — Odczyt ze skanu · XII 2026
+
+88. [Deutscher Reichsanzeiger, 5 IX 1883](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VJAE6OUII672ELT3X44KHRG4CFQ562K5?issuepage=6) · DE  
+   S. 6: wykaz spraw, wśród nich prawo do połowu ryb w jeziorze Piaschen-See w Łąkiem. — Odczyt ze skanu · XII 2026
+
+89. [Deutscher Reichsanzeiger, 21 I 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OHUBIAWDZNR2W3DPO5OH22OFNJRUFG2G?issuepage=10) · DE  
+   S. 10: lista odznaczonych, wśród nauczycieli von Kiedrowski z Adl. Lonken. — Odczyt ze skanu · XII 2026
+
+90. [Andrzej Szutowicz, Kmicic z Brzeźna Szlacheckiego, strona Straż Graniczna Brzeźno, 1 lutego 2020](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/czeslaw-chludzinski) · PL  
+   Opracowanie o komisariacie w Brzeźnie w latach 1933–1939. — Odczyt strony · XII 2026
 
 ## O opracowaniu
 
