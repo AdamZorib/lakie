@@ -954,7 +954,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 8: licytacja majątku Augusta Petrowa w Łąkiem. — Odczyt ze skanu · XII 2026
 
 79. [Deutscher Reichsanzeiger, 27 XII 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) · DE  
-   S. 8: odszkodowania za udziały w ziemi kowala w Łąkiem. — Tekst rozpoznany maszynowo · XII 2026
+   S. 8: odszkodowania za udziały w ziemi kowala w Łąkiem. — Odczyt ze skanu · XII 2026
 
 80. [Deutscher Reichsanzeiger, 7 III 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2YJSXGLWHMYTZZU7XBZ3LBP37OYY7QR?issuepage=15) · DE  
    S. 15: podział ziemi kowala i bagna w Łąkiem. — Odczyt ze skanu · XII 2026
@@ -966,7 +966,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 4: prośba naczelnika okręgu o pomoc dla pogorzelców. — Odczyt ze skanu · XII 2026
 
 83. [Badische Presse, 9 V 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LF2O65ANQGAYV64SJT7FN5D7DWUIFHWS?issuepage=2) · DE  
-   S. 2: te same liczby spalonych budynków. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2: te same liczby spalonych budynków. — Odczyt ze skanu · XII 2026
 
 84. [Berliner Abendpost, 15 IV 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JX5WQTGCYZMB2AFZKKCJA4SUTM5DO7II?issuepage=6) · DE  
    S. 6: skutki wiosennych burz, wśród nich pożar ołtarza w Borzyszkowach. — Odczyt ze skanu · XII 2026
