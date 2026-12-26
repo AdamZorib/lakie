@@ -146,6 +146,18 @@ W kwietniu 1914 roku w Łąkiem wybuchł wielki pożar. Spłonęło 31 domów
 
 Od czego się zaczęło i czy ktoś zginął, nie wiemy. Trzy i pół miesiąca później wybuchła wojna.
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 149 wpisów z miejscem Lonken albo Adlig Lonken w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Adlig Lanken. To 129 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 34 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [58](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: August Günther II. Z 1915 roku: Josef Prondsinski, August von Prondzinski, Jos. Turczynski, Albert von Chamier-Glisczinski, Franz Gruba, Anton von Wittka-Jezewski. Z 1916 roku: Hermann Pich, Paul Dommer, Carl Schmoldt, Gustav Fritsch, Johann Klonzynski, Emil Hardtke, Stephan von Prondzynski, Josef Gostomczyk, Karl Moldenhauer. Z 1917 roku: Otto Zurdel, Karl Dommer, Josef von Gliszczynski, Willy Waschkow, Emil Brüssow, Michael Jezewski, Johann Günther. Z 1918 roku: Franz Tandecki, Josef Rekowski, Fritz Steinhauer, Josef Chamier Gliszynski, August von Depka-Prondzinski, Johann von Rekowski, Joseph Mischke, Clemens Günther, Hieronymus von Smuda-Trzebiatowski, Alexander von Zmuda-Trzebiatowsky. Z 1919 roku: Hugo Bauschke. [58](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Nazwisko Trzebiatowski, często z przydomkiem Zmuda albo Smuda, stoi na listach 23 razy. [58](https://doi.org/10.5281/zenodo.18330751)
+
+Po wojnie wieś postawiła pomnik. Dziś są na nim 32 nazwiska po polsku, z datami śmierci. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) Porównaliśmy je z niemieckimi listami. Co najmniej piętnaście osób jest najpewniej tu i tu. Józef Myszka zginął według pomnika 10 kwietnia 1918 roku, a na liście z 27 czerwca jest Joseph Mischke. Hipolit Günter z pomnika to najpewniej Hippolit Günther ze 176. pułku piechoty. Na liście z grudnia 1915 roku był ranny, a na liście z lipca 1916 zaginiony. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) [58](https://doi.org/10.5281/zenodo.18330751)
+
+Na pomniku nie ma za to Paula Dommera, Emila Hardtkego, Karla Moldenhauera i jeszcze kilkunastu ludzi. Przy nich niemieckie listy też podają Łąkie i słowo „tot”. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) [58](https://doi.org/10.5281/zenodo.18330751) Dlaczego ich nie ma, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1920–1921 · „Nie dostał ani jednego głosu”
 
 W 1920 roku Łąkie znalazło się w Polsce. Zaraz potem wieś pokłóciła się o sołtysa. Zachowały się protokoły i listy obu stron. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
@@ -206,7 +218,7 @@ Wyrok gazeta podała dopiero w marcu 1926 roku. Pięć dni aresztu i 18 tysi�
 
 ### Brzoza za każdego
 
-Na pierwszej wojnie zginęło 32 mieszkańców Łąkiego. Służyli w niemieckim wojsku. W 1926 roku wieś postawiła im pomnik, już w Polsce. Wymyślił to Stanisław Karpus, kierownik szkoły. Miał najwyżej 22 lata. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
+Na pomniku są nazwiska 32 mieszkańców Łąkiego, którzy zginęli na pierwszej wojnie. Służyli w niemieckim wojsku. W 1926 roku wieś postawiła im pomnik, już w Polsce. Wymyślił to Stanisław Karpus, kierownik szkoły. Miał najwyżej 22 lata. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
 
 Poświęcono go w lipcu. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470) Dokładnego dnia nie znamy. Gazeta opisała uroczystość 23 lipca. Od południa przybywały delegacje z okolicznych parafii. Pomnik poświęcił ksiądz Tychnowski z Borzyszków. Mówił nauczyciel Molski. „Matki, wdowy i sieroty do głębi były wzruszone a tu i ówdzie odezwał się szloch”. Grała miejscowa orkiestra, śpiewały dzieci. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470)
 
@@ -367,6 +379,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914** — Friedrich Lorentz drukuje bajkę z Łąkiego. [20](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
 
 **IV 1914** — Pożar 31 domów. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71068946/page/n2/mode/1up)
+
+**1914–1919** — Listy strat z wojny. Przy 34 nazwiskach słowo „nie żyje”. [58](https://doi.org/10.5281/zenodo.18330751)
 
 **29 VIII 1920** — Wybory sołtysa. Wygrywa Kapiszka. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
 
@@ -613,7 +627,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Za „Constitutionelle Correspondenz”: gmina szkolna w Lonken nie chce dać nauczycielowi podwyżki; wojsko; sześć osób aresztowanych. — Odczyt ze skanu · XII 2026
 
 10. [Königlich Preußischer Staats-Anzeiger, 2 VI 1865](https://www.digitale-sammlungen.de/de/view/bsb10486488?page=551) · DE  
-   Sąd w Człuchowie, 21 II 1865: licytacja części dóbr Adl. Lonken nr 103 lit. M i T Augusta Petrowa, wartość 12 083 talary; termin 21 IX 1865. — Odczyt ze skanu · XII 2026
+   Sąd w Człuchowie, 21 II 1865: licytacja części dóbr Adl. Lonken nr 103 lit. M i T Augusta Petrowa, wartość 12 083 talary; termin 21 IX 1865. — Odczyt ze skanu · XII 2026
 
 11. [Berliner Gerichts-Zeitung, nr 77, 7 VII 1868](https://www.digitale-sammlungen.de/de/view/bsb10491241?page=343) · DE  
    Proces Petrowa i Binnebösego: sprzedaż dóbr Adlich Lonken, chuda świnia i trochę słomy. — Odczyt ze skanu · XII 2026
@@ -755,6 +769,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 57. [R. Schultz, Bericht über die botanische Erforschung des Kreises Schlochau, w: Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg 31, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174) · DE  
    S. 6 (obraz 174): gleby, uprawy i chleb z ziemniaków w powiecie. S. 9 (obraz 177): podziękowanie dla dziedzica Puttkamera, „Adl. Lonken”. — Odczyt ze skanu · XII 2026
+
+58. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 149 wpisów z miejscem Lonken albo Adlig Lonken, Kreis Schlochau, 129 różnych nazwisk z imieniem, 34 ze słowem „tot”. Także z przekręconą nazwą, na przykład Adlig Lanken. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
