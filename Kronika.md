@@ -2,7 +2,7 @@
 
 Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
 
-## 1374–1789 · „Bo rola jest tam licha”
+## 1374–1810 · „Bo rola jest tam licha”
 
 Krzyżacy dali tę wieś jednemu człowiekowi. Dwieście lat później dzieliło ją już kilkunastu szlachciców. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n254/mode/1up)
 
@@ -47,6 +47,12 @@ Ksiądz Bork zapisał też, że nazwa wsi pochodzi od „obfitych łąk i pastw
 ### Jedenaście kawałków
 
 W 1772 roku przyszli Prusacy i spisali wieś. Dzieliła się na 11 części. Naliczyli tylko 96 osób, choć w 1753 roku parafia miała ich w spisie 245. U sąsiadów też wyszło za mało. Spis był więc pewnie niepełny. [5](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=139) [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Siedemnaście lat później było tu trzydzieści dymów, czyli domów. Wieś zapisano jako „Lonke Schlachetzke”, Łąkie Szlacheckie. [6](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=270)
+
+### Mikołaj, który nie dał znaku życia
+
+Mikołaj Aubrecht-Prądzyński był synem Józefa, dawnego właściciela jednej z części Łąkiego. Urodził się między 1740 a 1750 rokiem. W ósmym roku życia opuścił dom. Trafił gdzieś na ziemie, które potem zajęła Rosja. W 1768 roku służył po polskiej stronie w konfederacji. Od tego czasu krewni w Prusach nie mieli od niego wiadomości. [77](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K563DHMZO4UKIFR7UMEHWEK6KM2MFQA2?issuepage=9)
+
+Krewni chcieli przejąć to, co do niego należało. W grudniu 1809 roku sąd wyższy Prus Zachodnich napisał więc wezwanie, a w czerwcu 1810 roku wydrukowała je gazeta z Hamburga. Mikołaj miał się zgłosić najpóźniej 26 grudnia 1810 roku. Inaczej sąd uzna go za zmarłego. [77](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K563DHMZO4UKIFR7UMEHWEK6KM2MFQA2?issuepage=9) W 1768 roku zawiązała się konfederacja barska. Gazeta nie podaje jej nazwy, ale najpewniej chodzi o nią. Czy ktoś się zgłosił, nie wiemy.
 
 ## 1841–1874 · Wojsko, chuda świnia i zbiegły dziedzic
 
@@ -96,7 +102,7 @@ W czerwcu 1874 roku król Prus zdecydował, że osiem miejscowości złożonyc
 
 ## 1874–1918 · Rubryka z zerem, bajka i ogień
 
-W 1910 roku Łąkie miało 865 mieszkańców i sto domów. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Cztery lata później ogień zniszczył 31 domów. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71068946/page/n2/mode/1up)
+W 1910 roku Łąkie miało 865 mieszkańców i sto domów. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Cztery lata później spłonęło 12 domów mieszkalnych i 21 budynków gospodarczych. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4)
 
 ### Prośba o inny powiat
 
@@ -127,6 +133,12 @@ Nie patrzył tylko na kwiaty. Zapisał, że ziemia w powiecie jest licha i wie
 Ksiądz Welnitz z [Przechlewa](https://adamzorib.github.io/przechlewo/) i inni napisali skargę. Popierali liberała Neukircha, a on przegrał z konserwatystą von Helldorffem. Uważali, że okręgi podzielono na korzyść konserwatystów. Niektóre małe wsie głosowały u siebie, a Łąkie miało 825 mieszkańców i musiało iść do sąsiadów. Skarga nazwała to „non plus ultra”, czyli szczytem wszystkiego. [61](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
 
 Komisja parlamentu przyznała, że długa droga utrudnia głosowanie i wpływa na wynik. Zaproponowała jednak uznać wybór za ważny. O okręgach chciała tylko zawiadomić rząd pruski. [61](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) Co było dalej, nie wiemy.
+
+### Ziemia kowala
+
+Gospodarze z Łąkiego mieli wspólną ziemię: grunt kowala i bagno zwane Knasterbruch. Każdy miał w nich udział. Około 1890 roku ziemię podzielono, a udziały spłacono. [79](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) [80](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2YJSXGLWHMYTZZU7XBZ3LBP37OYY7QR?issuepage=15)
+
+Calixtus von Zmuda-Trzebiatowski miał dostać 87 marek. [80](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2YJSXGLWHMYTZZU7XBZ3LBP37OYY7QR?issuepage=15) Na Leona Puttkammera przypadało 225 marek. [79](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) Urząd ogłaszał te sumy w gazecie, bo na gospodarstwach ciążyły długi i o pieniądze mogli upomnieć się wierzyciele. Kto był wtedy kowalem i co się z nim stało, nie wiemy.
 
 ### Pieniądze na kaplicę
 
@@ -180,13 +192,25 @@ Ofiarą tego żartu jest Żyd, bo bajka niesie dawne uprzedzenie. Lorentz wydał
 
 ### „Prawie cała wieś leży w popiele”
 
-W kwietniu 1914 roku w Łąkiem wybuchł wielki pożar. Spłonęło 31 domów, dużo paszy, maszyny i bydło. „Prawie cała wieś leży w popiele”, napisała gazeta z Poznania. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71068946/page/n2/mode/1up) To chyba przesada, bo domów było sto. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Gazeta z Torunia wymieniła potem Łąkie wśród większych pożarów całego roku. Pisała o 31 budynkach, a nie domach. [19](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_002_168874)
+W kwietniu 1914 roku w Łąkiem wybuchł wielki pożar. Spłonęło ponad trzydzieści budynków, dużo paszy, maszyny i bydło. „Prawie cała wieś leży w popiele”, napisała gazeta z Poznania. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71068946/page/n2/mode/1up) To chyba przesada, bo domów było sto. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Gazeta z Torunia wymieniła potem Łąkie wśród większych pożarów całego roku. Pisała o 31 budynkach. [19](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_002_168874)
 
 ![„Fast das ganze Dorf liegt in Asche”](assets/pozar-1914.webp)
 
 „Posener Tageblatt” o pożarze. Powiat podano błędnie: wieś należała do człuchowskiego. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71068946/page/n2/mode/1up)
 
 Od czego się zaczęło i czy ktoś zginął, nie wiemy. Trzy i pół miesiąca później wybuchła wojna.
+
+### Serdeczna prośba
+
+Paliło się we wtorek, najpewniej 14 kwietnia. Najpierw stanęło w ogniu dziesięć budynków. Potem zajęło się dalsze dwadzieścia jeden. Większość była z drewna, pod słomą. Osiem sikawek długo nie dawało rady. [81](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JUCQIZHW644XPHPJDHMNELXQQO7BTFTG?issuepage=19)
+
+W maju Becher, naczelnik okręgu z [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/), ogłosił w berlińskiej gazecie „Serdeczną prośbę”. Podał dokładniejsze liczby: spłonęło 12 domów mieszkalnych i 21 budynków gospodarczych. Wiele rodzin nie miało gdzie mieszkać. Mebli nikt nie ubezpieczył, a „biedne” domy tylko na małe sumy. O mieszkańcach napisał, że są pracowici i skromni. Prosił czytelników o datki. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4) Te same liczby powtórzyła gazeta z Karlsruhe. [83](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LF2O65ANQGAYV64SJT7FN5D7DWUIFHWS?issuepage=2)
+
+![„Herzliche Bitte”](assets/u_prosba1914.webp)
+
+Po polsku: serdeczna prośba. Naczelnik okręgu Becher prosi w gazecie o datki dla pogorzelców z Łąkiego. Adlig Lonken to Łąkie. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4)
+
+Ile pieniędzy przysłano, nie wiemy.
 
 ### Listy strat
 
@@ -420,9 +444,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1772** — Prusacy spisują 11 części wsi. [5](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=139)
 
+**30 VI 1810** — Sąd szuka przez gazetę Mikołaja Aubrecht-Prądzyńskiego. [77](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K563DHMZO4UKIFR7UMEHWEK6KM2MFQA2?issuepage=9)
+
 **1841** — Remigius Rowinski zostaje nauczycielem. [7](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=850)
 
 **IX 1849** — Gazeta pisze o wojsku w Łąkiem i sześciu aresztowanych. [9](https://www.digitale-sammlungen.de/de/view/bsb10487655?page=910)
+
+**21 IX 1865** — Termin licytacji majątku Petrowa, wycenionego na 12 083 talary. [78](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5TM42NYAMMSF426ZZIBKMFUKIESXJ224?issuepage=8)
 
 **3 VII 1866** — Dragon Hoffmann zaginął w bitwie pod Sadową. [13](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=106)
 
@@ -442,6 +470,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XII 1890** — Łąkie głosuje w Brzeźnie Szlacheckim. [61](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
 
+**III 1891** — Ogłoszenie o podziale ziemi kowala i bagna. [80](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2YJSXGLWHMYTZZU7XBZ3LBP37OYY7QR?issuepage=15)
+
 **X 1899** — 3000 marek na budowę kaplicy ewangelickiej. [63](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_252_259496/page/n2)
 
 **5 VI 1900** — Po święcie strzelców żydowski pomocnik sklepowy zostaje raniony nożem. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_232_260910/page/n4)
@@ -452,7 +482,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914** — Friedrich Lorentz drukuje bajkę z Łąkiego. [20](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
 
-**IV 1914** — Pożar 31 domów. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71068946/page/n2/mode/1up)
+**IV 1914** — Pożar. Płonie 12 domów i 21 budynków gospodarczych. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4)
+
+**6 V 1914** — Naczelnik okręgu prosi o datki dla pogorzelców. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4)
 
 **1914–1919** — Listy strat z wojny. Przy 34 nazwiskach słowo „nie żyje”. [59](https://doi.org/10.5281/zenodo.18330751)
 
@@ -671,7 +703,7 @@ Betlejem leżało zaraz za Jeruzalem, trochę dalej na południe. W 2001 roku 
 
 Łąkie, deutsch Lonken oder Adlig Lonken, wurde 1374 von Hochmeister Winrich von Kniprode an Petze von der Bryse verliehen. Weil der Acker „geringe“ war, gab man statt Pflugkorn nur einen Scheffel Hafer von jeder besetzten Hufe. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 gehörte das Dorf vielen kleinen Adelsfamilien. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n254/mode/1up) 1753 zählte man in der Pfarrei 245 Einwohner in Lonken. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
 
-1849 wurde Militär ins Dorf geschickt, weil die Schulgemeinde dem Lehrer die Gehaltszulage verweigerte. Sechs Personen wurden verhaftet. [9](https://www.digitale-sammlungen.de/de/view/bsb10487655?page=910) 1868 stand der Gutsbesitzer August Petrow in Berlin vor Gericht. Der Käufer hatte nur „ein mageres Schwein und etwas Stroh“ vorgefunden. [11](https://www.digitale-sammlungen.de/de/view/bsb10491241?page=343) Im April 1914 brannten 31 Häuser ab. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71068946/page/n2/mode/1up)
+1849 wurde Militär ins Dorf geschickt, weil die Schulgemeinde dem Lehrer die Gehaltszulage verweigerte. Sechs Personen wurden verhaftet. [9](https://www.digitale-sammlungen.de/de/view/bsb10487655?page=910) 1868 stand der Gutsbesitzer August Petrow in Berlin vor Gericht. Der Käufer hatte nur „ein mageres Schwein und etwas Stroh“ vorgefunden. [11](https://www.digitale-sammlungen.de/de/view/bsb10491241?page=343) Im April 1914 brannten 12 Wohnhäuser und 21 Wirtschaftsgebäude ab. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4)
 
 Einwohner: 752 im Jahr 1871, 838 im Jahr 1885 und 865 im Jahr 1910. [21](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=175) [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Seit 1920 gehört Lonken zu Polen, 1921 waren es 720. [37](https://archive.org/details/skorowidzmiejsco11pola)
 
@@ -908,6 +940,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 76. [Głos Dziennik Pomorza, 6 II 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66663) · PL  
    S. 11: rada gminy Lipnica daje powiatowi pieniądze na drogi, w tym na prawie dziesięć kilometrów Brzeźno Szlacheckie – Łąkie – Borzyszkowy. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Staats- und gelehrte Zeitung des Hamburgischen unpartheyischen Correspondenten, 30 VI 1810](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K563DHMZO4UKIFR7UMEHWEK6KM2MFQA2?issuepage=9) · DE  
+   S. 9: sąd w Kwidzynie szuka zaginionych, pod numerem 6 człowiek z Łąkiego. — Odczyt ze skanu · XII 2026
+
+78. [Königlich Preußischer Staats-Anzeiger, 1 III 1865](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5TM42NYAMMSF426ZZIBKMFUKIESXJ224?issuepage=8) · DE  
+   S. 8: licytacja majątku Augusta Petrowa w Łąkiem. — Odczyt ze skanu · XII 2026
+
+79. [Deutscher Reichsanzeiger, 27 XII 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) · DE  
+   S. 8: odszkodowania za udziały w ziemi kowala w Łąkiem. — Tekst rozpoznany maszynowo · XII 2026
+
+80. [Deutscher Reichsanzeiger, 7 III 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2YJSXGLWHMYTZZU7XBZ3LBP37OYY7QR?issuepage=15) · DE  
+   S. 15: podział ziemi kowala i bagna w Łąkiem. — Odczyt ze skanu · XII 2026
+
+81. [Deutsche Tageszeitung, 18 IV 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JUCQIZHW644XPHPJDHMNELXQQO7BTFTG?issuepage=19) · DE  
+   S. 19: przebieg pożaru w Łąkiem. — Odczyt ze skanu · XII 2026
+
+82. [Deutsche Tageszeitung, 6 V 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4) · DE  
+   S. 4: prośba naczelnika okręgu o pomoc dla pogorzelców. — Odczyt ze skanu · XII 2026
+
+83. [Badische Presse, 9 V 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LF2O65ANQGAYV64SJT7FN5D7DWUIFHWS?issuepage=2) · DE  
+   S. 2: te same liczby spalonych budynków. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
