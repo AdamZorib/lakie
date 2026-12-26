@@ -20,7 +20,7 @@ Petze dostał też prawo patronatu, czyli prawo wskazywania księdza dla kościo
 
 ### Do cudzego młyna
 
-W 1492 roku dwaj bracia dostali młyn w [Borowym Młynie](https://adamzorib.github.io/borowy-mlyn/#mlyn1492). Osiem wsi musiało odtąd wozić do nich zboże. Jedną z nich było Łąkie. [49](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Osiemdziesiąt lat później wieś miała już własny młyn o jednym kole. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n254/mode/1up)
+W 1492 roku dwaj bracia dostali młyn w [Borowym Młynie](https://adamzorib.github.io/borowy-mlyn/#mlyn1492). Osiem wsi musiało odtąd wozić do nich zboże. Jedną z nich było Łąkie. [50](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Osiemdziesiąt lat później wieś miała już własny młyn o jednym kole. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n254/mode/1up)
 
 ### Święty, Mądry i sąsiedzi
 
@@ -98,6 +98,12 @@ W czerwcu 1874 roku król Prus zdecydował, że osiem miejscowości złożonyc
 
 W 1910 roku Łąkie miało 865 mieszkańców i sto domów. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Cztery lata później ogień zniszczył 31 domów. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71068946/page/n2/mode/1up)
 
+### Prośba o inny powiat
+
+W lutym 1876 roku mieszkańcy [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/) napisali do sejmu w Berlinie. Prosili, żeby [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/), Brzeźno i Łąkie odłączyć od powiatu człuchowskiego i przyłączyć do miasteckiego. Gdyby się nie dało, to do bytowskiego. [60](https://www.digitale-sammlungen.de/de/view/bsb11327885?page=1251) Czy ktoś spytał o zdanie ludzi z Łąkiego, nie wiemy.
+
+Posłowie z komisji nie byli zgodni. Jedni mówili, że powiat miastecki dostałby wyrównanie za tereny, które miał oddać. Inni wątpili, czy mu na tym zależy. Komisja zaproponowała przekazać prośbę rządowi, tylko do wiadomości. [60](https://www.digitale-sammlungen.de/de/view/bsb11327885?page=1251) Co postanowił cały sejm, nie wiemy. W 1890 roku Łąkie nadal było w powiecie człuchowskim. [61](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
+
 ### Mistrz rybacki przed sądem
 
 W 1885 roku mistrz rybacki z Łąkiego, Anton Lietz, stanął przed sądem w Chojnicach. Przysiągł nieprawdę, choć nieumyślnie. Dostał dziewięć miesięcy więzienia. [15](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr137/page/n2/mode/1up) O co był spór, gazeta nie napisała.
@@ -110,9 +116,37 @@ Szesnaście lat wcześniej, w spisie z 1871 roku, zapisano też, kto umie czy
 
 ### Chleb w kolorze torfu
 
-W 1889 roku Richard Schultz, kandydat na nauczyciela, spisywał rośliny powiatu. Wysłało go towarzystwo botaniczne z Królewca. W Łąkiem przyjął go dziedzic Puttkamer. Schultz dziękował mu potem publicznie za bardzo miłą gościnę. [57](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
+W 1889 roku Richard Schultz, kandydat na nauczyciela, spisywał rośliny powiatu. Wysłało go towarzystwo botaniczne z Królewca. W Łąkiem przyjął go dziedzic Puttkamer. Schultz dziękował mu potem publicznie za bardzo miłą gościnę. [58](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
 
-Nie patrzył tylko na kwiaty. Zapisał, że ziemia w powiecie jest licha i wiele pól musi po kilka lat odpoczywać. Szczególnie dużo sadzono ziemniaków. Suszono je, mielono i mieszano z mąką. Na pięć części ziemniaków dawano jedną część mąki. Chleb z tego ciasta miał kolor torfu. [57](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
+Nie patrzył tylko na kwiaty. Zapisał, że ziemia w powiecie jest licha i wiele pól musi po kilka lat odpoczywać. Szczególnie dużo sadzono ziemniaków. Suszono je, mielono i mieszano z mąką. Na pięć części ziemniaków dawano jedną część mąki. Chleb z tego ciasta miał kolor torfu. [58](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
+
+### Trzy czwarte mili do głosowania
+
+2 grudnia 1890 roku wybierano posła do parlamentu w Berlinie. Łąkie nie miało własnego lokalu. Głosowano w [Brzeźnie Szlacheckim](https://adamzorib.github.io/brzezno-szlacheckie/). Według skargi trzeba było iść trzy czwarte mili, czyli ponad pięć i pół kilometra. [61](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) Na dzisiejszej mapie jest to w linii prostej niewiele ponad trzy kilometry. [52](https://www.openstreetmap.org/#map=14/54.0286/17.2917)
+
+Ksiądz Welnitz z [Przechlewa](https://adamzorib.github.io/przechlewo/) i inni napisali skargę. Popierali liberała Neukircha, a on przegrał z konserwatystą von Helldorffem. Uważali, że okręgi podzielono na korzyść konserwatystów. Niektóre małe wsie głosowały u siebie, a Łąkie miało 825 mieszkańców i musiało iść do sąsiadów. Skarga nazwała to „non plus ultra”, czyli szczytem wszystkiego. [61](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
+
+Komisja parlamentu przyznała, że długa droga utrudnia głosowanie i wpływa na wynik. Zaproponowała jednak uznać wybór za ważny. O okręgach chciała tylko zawiadomić rząd pruski. [61](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) Co było dalej, nie wiemy.
+
+### Pieniądze na kaplicę
+
+W 1895 roku mieszkało w Łąkiem 209 ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) W kwietniu 1899 roku gazeta wymieniła dary dla kościołów na Pomorzu. Pani Puttkammer z Łąkiego dała kościołowi w Tuchomiu dwa wazony na ołtarz z bukietami. [62](https://archive.org/details/jbc.bj.uj.edu.pl.0165_NDIGCZAS042923_110126530/page/n1)
+
+W październiku tego samego roku gazeta napisała, że pomorski synod przyznał 3000 marek na budowę kaplicy w Łąkiem. Pieniądze były z kościelnej zbiórki. [63](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_252_259496/page/n2) Czy kaplica stanęła, nie wiemy.
+
+![„Adl. Lonken (Kapellenbau) 3000”](assets/u_kaplica1899.webp)
+
+Lista pieniędzy na budowy kościelne. Adl. Lonken to Łąkie, „Kapellenbau” to budowa kaplicy. [63](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_252_259496/page/n2)
+
+### Bójka po święcie strzelców
+
+5 czerwca 1900 roku strzelcy z Brzeźna Szlacheckiego urządzili święto w lesie koło Łąkiego. Przyszło dużo ludzi. W drodze do domu robotnicy Franz i Hugo Somnitz spod Trzebiatkowej śpiewali piosenkę z okrzykiem „Hepp-Hepp-Hurrah!”. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_232_260910/page/n4)
+
+Usłyszał to żydowski pomocnik sklepowy z Berlina. Gazeta nazwała go tylko P. Mówił, że ten śpiew go rozdrażnił. Miał zawołać: „Co wy śpiewacie, smarkacze?” Tak podała gazeta. Doszło do dużej bójki i P. został raniony nożem. Za ten cios Hugo Somnitz dostał dziewięć miesięcy więzienia. Franzowi sąd udowodnił mniejszą winę i dał mu trzy tygodnie. Uznano je za odbyte, bo od 6 września siedział w areszcie. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_232_260910/page/n4)
+
+„Hepp-Hepp” to stary okrzyk przeciw Żydom. Od niego wzięły nazwę napady z 1819 roku. [66](https://de.wikipedia.org/wiki/Hep-Hep-Krawalle) W marcu 1900 roku zamordowano w Chojnicach gimnazjalistę Ernsta Wintera. Antysemici rozpuścili kłamstwo, że zrobili to Żydzi. W całej okolicy wybijano Żydom szyby, grożono im i raniono ich. Sprawcy nigdy nie znaleziono, ale opowieść o żydowskim mordzie była zmyślona. [67](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re)
+
+Tę samą piosenkę, według gazety pieśń stowarzyszeń, śpiewał jeden z oskarżonych o zamieszki w Czersku. 22 kwietnia 1900 roku około trzystu ludzi szło tam do synagogi z okrzykiem „Hepp-Hepp, hurrah!”. Wybito szyby. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_243_260921/page/n1) Co mieli na myśli Franz i Hugo, gazeta nie napisała.
 
 ### Rubryka z zerem
 
@@ -124,7 +158,7 @@ A przecież cztery lata później językoznawca Friedrich Lorentz wydał dług�
 
 W książce ze spisem jest też wycena ziemi do podatku. Hektar w Łąkiem miał dawać średnio 1 markę i 20 fenigów czystego dochodu. W [Mosinach](https://adamzorib.github.io/mosiny/) pod Człuchowem prawie osiem marek. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Krzyżacy mieli rację. Niektórzy sąsiedzi mieli jeszcze gorzej: w Lipnicy było to 80 fenigów. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-Na Gochach żartowano z takiej ziemi. Mówiono, że zając nie schowa się tam nawet w dojrzałym zbożu, bo zawsze widać mu uszy. Lepiej rosła gryka, ale i ona, jak mawiał stary młynarz Bielawa z Chamer Młyna, dobrze udaje się tylko co siódmy rok. Z kaszy, ziemniaków, boczku i cebuli robiono kiszkę kaszubską. Od 2006 roku jest na liście produktów tradycyjnych. [56](https://www.gov.pl/web/rolnictwo/kiszka-kaszubska-cziszka-kaszebska)
+Na Gochach żartowano z takiej ziemi. Mówiono, że zając nie schowa się tam nawet w dojrzałym zbożu, bo zawsze widać mu uszy. Lepiej rosła gryka, ale i ona, jak mawiał stary młynarz Bielawa z Chamer Młyna, dobrze udaje się tylko co siódmy rok. Z kaszy, ziemniaków, boczku i cebuli robiono kiszkę kaszubską. Od 2006 roku jest na liście produktów tradycyjnych. [57](https://www.gov.pl/web/rolnictwo/kiszka-kaszubska-cziszka-kaszebska)
 
 ### Bajka z Łąkiego
 
@@ -148,15 +182,15 @@ Od czego się zaczęło i czy ktoś zginął, nie wiemy. Trzy i pół miesiąc
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 149 wpisów z miejscem Lonken albo Adlig Lonken w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Adlig Lanken. To 129 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 34 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [58](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 149 wpisów z miejscem Lonken albo Adlig Lonken w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Adlig Lanken. To 129 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 34 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [59](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: August Günther II. Z 1915 roku: Josef Prondsinski, August von Prondzinski, Jos. Turczynski, Albert von Chamier-Glisczinski, Franz Gruba, Anton von Wittka-Jezewski. Z 1916 roku: Hermann Pich, Paul Dommer, Carl Schmoldt, Gustav Fritsch, Johann Klonzynski, Emil Hardtke, Stephan von Prondzynski, Josef Gostomczyk, Karl Moldenhauer. Z 1917 roku: Otto Zurdel, Karl Dommer, Josef von Gliszczynski, Willy Waschkow, Emil Brüssow, Michael Jezewski, Johann Günther. Z 1918 roku: Franz Tandecki, Josef Rekowski, Fritz Steinhauer, Josef Chamier Gliszynski, August von Depka-Prondzinski, Johann von Rekowski, Joseph Mischke, Clemens Günther, Hieronymus von Smuda-Trzebiatowski, Alexander von Zmuda-Trzebiatowsky. Z 1919 roku: Hugo Bauschke. August von Prondzinski był w czerwcu 1915 roku, dwa tygodnie po słowie „tot”, na liście rannych. Najpewniej więc wtedy nie zginął. [58](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1914 roku: August Günther II. Z 1915 roku: Josef Prondsinski, August von Prondzinski, Jos. Turczynski, Albert von Chamier-Glisczinski, Franz Gruba, Anton von Wittka-Jezewski. Z 1916 roku: Hermann Pich, Paul Dommer, Carl Schmoldt, Gustav Fritsch, Johann Klonzynski, Emil Hardtke, Stephan von Prondzynski, Josef Gostomczyk, Karl Moldenhauer. Z 1917 roku: Otto Zurdel, Karl Dommer, Josef von Gliszczynski, Willy Waschkow, Emil Brüssow, Michael Jezewski, Johann Günther. Z 1918 roku: Franz Tandecki, Josef Rekowski, Fritz Steinhauer, Josef Chamier Gliszynski, August von Depka-Prondzinski, Johann von Rekowski, Joseph Mischke, Clemens Günther, Hieronymus von Smuda-Trzebiatowski, Alexander von Zmuda-Trzebiatowsky. Z 1919 roku: Hugo Bauschke. August von Prondzinski był w czerwcu 1915 roku, dwa tygodnie po słowie „tot”, na liście rannych. Najpewniej więc wtedy nie zginął. [59](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
-Nazwisko Trzebiatowski, często z przydomkiem Zmuda albo Smuda, stoi na listach 23 razy. [58](https://doi.org/10.5281/zenodo.18330751)
+Nazwisko Trzebiatowski, często z przydomkiem Zmuda albo Smuda, stoi na listach 23 razy. [59](https://doi.org/10.5281/zenodo.18330751)
 
-Po wojnie wieś postawiła pomnik. Dziś są na nim 32 nazwiska po polsku, z datami śmierci. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) Porównaliśmy je z niemieckimi listami. Co najmniej piętnaście osób jest najpewniej tu i tu. Józef Myszka zginął według pomnika 10 kwietnia 1918 roku, a na liście z 27 czerwca jest Joseph Mischke. Hipolit Günter z pomnika to najpewniej Hippolit Günther ze 176. pułku piechoty. Na liście z grudnia 1915 roku był ranny, a na liście z lipca 1916 zaginiony. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) [58](https://doi.org/10.5281/zenodo.18330751)
+Po wojnie wieś postawiła pomnik. Dziś są na nim 32 nazwiska po polsku, z datami śmierci. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) Porównaliśmy je z niemieckimi listami. Co najmniej piętnaście osób jest najpewniej tu i tu. Józef Myszka zginął według pomnika 10 kwietnia 1918 roku, a na liście z 27 czerwca jest Joseph Mischke. Hipolit Günter z pomnika to najpewniej Hippolit Günther ze 176. pułku piechoty. Na liście z grudnia 1915 roku był ranny, a na liście z lipca 1916 zaginiony. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) [59](https://doi.org/10.5281/zenodo.18330751)
 
-Na pomniku nie ma za to Paula Dommera, Emila Hardtkego, Karla Moldenhauera i jeszcze kilkunastu ludzi. Przy nich niemieckie listy też podają Łąkie i słowo „tot”. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) [58](https://doi.org/10.5281/zenodo.18330751) Dlaczego ich nie ma, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+Na pomniku nie ma za to Paula Dommera, Emila Hardtkego, Karla Moldenhauera i jeszcze kilkunastu ludzi. Przy nich niemieckie listy też podają Łąkie i słowo „tot”. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) [59](https://doi.org/10.5281/zenodo.18330751) Dlaczego ich nie ma, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1920–1921 · „Nie dostał ani jednego głosu”
 
@@ -190,7 +224,7 @@ Ginter jeszcze w czerwcu prosił o zaległą pensję. Nowy sołtys odpowiadał
 
 ## 1921–1939 · Zielona granica, masło i pomnik
 
-Granica z Niemcami biegła niecałe dwa i pół kilometra na północ od wsi. [50](http://igrek.amzp.pl/TK25_1969) W 1921 roku Łąkie miało 720 mieszkańców i 84 domy. [37](https://archive.org/details/skorowidzmiejsco11pola)
+Granica z Niemcami biegła niecałe dwa i pół kilometra na północ od wsi. [51](http://igrek.amzp.pl/TK25_1969) W 1921 roku Łąkie miało 720 mieszkańców i 84 domy. [37](https://archive.org/details/skorowidzmiejsco11pola)
 
 ### Worek wełny
 
@@ -198,7 +232,15 @@ Granica z Niemcami biegła niecałe dwa i pół kilometra na północ od wsi. 
 
 ![Granica dziś](assets/slupek.webp)
 
-Słupek C 173 w Nowym Brzeźnie, około pięciu kilometrów na zachód od Łąkiego. To kopia. Postawiono ją w 2018 roku w miejscu dawnej granicy. Fot. YazJazz, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl). [53](https://commons.wikimedia.org/wiki/File:Nowe_Brze%C5%BAno_-_s%C5%82upek_graniczny.jpg)
+Słupek C 173 w Nowym Brzeźnie, około pięciu kilometrów na zachód od Łąkiego. To kopia. Postawiono ją w 2018 roku w miejscu dawnej granicy. Fot. YazJazz, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl). [54](https://commons.wikimedia.org/wiki/File:Nowe_Brze%C5%BAno_-_s%C5%82upek_graniczny.jpg)
+
+### Reszta gminy
+
+Po wytyczeniu granicy część gminy Łąkie została w Niemczech. Tak samo było z Brzeźnem Szlacheckim. Ustawa z 21 lipca 1922 roku przyłączyła obie części do powiatu miasteckiego. Nazwała je „Restgemeinden”, czyli reszty gmin. [68](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77331289/page/n6) Jak duża była ta reszta i czy ktoś tam mieszkał, ustawa nie mówi.
+
+![„Restgemeinden Adl. Briesen und Adl. Lonken”](assets/u_ustawa1922.webp)
+
+Po polsku: reszty gmin Brzeźno Szlacheckie i Łąkie. Kawałek ustawy, która przyłączyła je do powiatu miasteckiego. [68](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77331289/page/n6)
 
 ### Wzór nauczyciela
 
@@ -280,6 +322,10 @@ Strażnik graniczny z placówki w Łąkiem, Alojzy Kwasucki, umiał obchodzić
 
 Potem Kwasucki szedł z żołnierzami na wschód. Niemcy strzelali. Schował się w krzakach i wyszedł dopiero około północy. W jakiejś chłopskiej chacie dostał jeść. Następnego dnia złapał go niemiecki patrol. Mówił płynnie po niemiecku, więc go puścili. Przeżył wojnę. [39](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-lakie/alojzy-kwasucki)
 
+### Komisja chodzi po wsi
+
+W 1941 roku w Borowym Młynie powstała komisja z miejscowych Niemców. Chodziła po okolicznych wsiach, także po Łąkiem. Wybierała Polaków, których chciała wpisać na niemiecką listę narodową. Potem spotkał się z nimi niemiecki starosta z Chojnic. Namawiał, a opornym groził obozem koncentracyjnym. Część ludzi uległa. [49](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-27.pdf) Ilu z Łąkiego, nie wiemy.
+
 ### Jedno nazwisko
 
 W Prusach Zachodnich Niemcy brali miejscowych do swojego wojska. Dwudziestu ludzi z Łąkiego zginęło na froncie wschodnim, pięciu na zachodzie. Dwaj inni zginęli jako polscy żołnierze, w dywizji pancernej. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
@@ -318,7 +364,7 @@ Po wojnie granica przesunęła się daleko na zachód. Łąkie przestało być w
 
 Zaraz po Bożym Narodzeniu 2001 roku o osadach napisała gazeta. W Betlejem od trzydziestu lat nikt nie mieszkał. Zostały ruiny. W Jeruzalem z pięciu gospodarstw były już tylko dwa. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783)
 
-Mieszkańcy nie lubili tej nazwy. Woleli mówić, że mieszkają na Wybudowaniu w Łąkiem. Jedna opowieść mówiła, że ktoś zobaczył kiedyś w śniegu paśnik dla zwierząt i pomyślał o stajence. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783) Obie nazwy, zapisane po polsku, są już na mapie z 1939 roku. [50](http://igrek.amzp.pl/TK25_1969)
+Mieszkańcy nie lubili tej nazwy. Woleli mówić, że mieszkają na Wybudowaniu w Łąkiem. Jedna opowieść mówiła, że ktoś zobaczył kiedyś w śniegu paśnik dla zwierząt i pomyślał o stajence. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783) Obie nazwy, zapisane po polsku, są już na mapie z 1939 roku. [51](http://igrek.amzp.pl/TK25_1969)
 
 ### Nowy kamień
 
@@ -326,9 +372,9 @@ W 2006 roku mieszkańcy odnowili pomnik ze swoich składek. Dopisali tych, kt�
 
 ### Dziś
 
-W 2021 roku w Łąkiem mieszkało 412 osób. [42](https://www.polskawliczbach.pl/wies_Lakie_lipnica_pomorskie) W 1910 roku było ich ponad dwa razy więcej. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Wieś ma teraz własny kościół. [51](https://www.openstreetmap.org/#map=14/54.0286/17.2917) W 2002 roku Cichosz pisał, że zbudowano go niedawno. Budował go syn człowieka, który mieszkał w Łąkiem i długo był kościelnym w Borzyszkowach. Szkoła była już wtedy nieczynna. Dzieci dojeżdżały do Brzeźna. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/)
+W 2021 roku w Łąkiem mieszkało 412 osób. [42](https://www.polskawliczbach.pl/wies_Lakie_lipnica_pomorskie) W 1910 roku było ich ponad dwa razy więcej. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Wieś ma teraz własny kościół. [52](https://www.openstreetmap.org/#map=14/54.0286/17.2917) W 2002 roku Cichosz pisał, że zbudowano go niedawno. Budował go syn człowieka, który mieszkał w Łąkiem i długo był kościelnym w Borzyszkowach. Szkoła była już wtedy nieczynna. Dzieci dojeżdżały do Brzeźna. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/)
 
-Powiatowy wykaz zabytków z lat 2023–2026 wymienia w Łąkiem trzy stare chałupy, dwa domy i stodołę. [55](https://powiatbytowski.pl/files/file_add/download/236_program-opieki-nad-zabytkami-2023-2026.pdf)
+Powiatowy wykaz zabytków z lat 2023–2026 wymienia w Łąkiem trzy stare chałupy, dwa domy i stodołę. [56](https://powiatbytowski.pl/files/file_add/download/236_program-opieki-nad-zabytkami-2023-2026.pdf)
 
 ### Czego nie wiemy
 
@@ -344,7 +390,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1374** — Petze von der Bryse dostaje dobra Lancke. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**1492** — Wieś ma wozić zboże do młyna w Borowym Młynie. [49](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+**1492** — Wieś ma wozić zboże do młyna w Borowym Młynie. [50](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 **1553** — Król daje nowy dokument w miejsce tych, które przepadły w wojnach. Rok według odpisu. [2](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
 
@@ -368,11 +414,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 VI 1874** — Łąkie zostaje gminą wiejską. [14](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=286)
 
+**II 1876** — Prośba o przeniesienie Łąkiego do powiatu miasteckiego. [60](https://www.digitale-sammlungen.de/de/view/bsb11327885?page=1251)
+
 **VI 1885** — Mistrz rybacki Lietz skazany w Chojnicach. [15](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr137/page/n2/mode/1up)
 
 **1887** — Dwie klasy i dwaj nauczyciele. [16](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
 
-**1889** — Botanik Schultz w gościnie u dziedzica Puttkamera. [57](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
+**1889** — Botanik Schultz w gościnie u dziedzica Puttkamera. [58](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
+
+**2 XII 1890** — Łąkie głosuje w Brzeźnie Szlacheckim. [61](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
+
+**X 1899** — 3000 marek na budowę kaplicy ewangelickiej. [63](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_252_259496/page/n2)
+
+**5 VI 1900** — Po święcie strzelców żydowski pomocnik sklepowy zostaje raniony nożem. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_232_260910/page/n4)
 
 **4 VII 1913** — Antonina Szada-Borzyszkowska ratuje tonącego chłopca. [17](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_218_168464/page/n5/mode/1up)
 
@@ -380,7 +434,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1914** — Pożar 31 domów. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71068946/page/n2/mode/1up)
 
-**1914–1919** — Listy strat z wojny. Przy 34 nazwiskach słowo „nie żyje”. [58](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 34 nazwiskach słowo „nie żyje”. [59](https://doi.org/10.5281/zenodo.18330751)
 
 **29 VIII 1920** — Wybory sołtysa. Wygrywa Kapiszka. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
 
@@ -389,6 +443,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 I 1921** — Nowym sołtysem jest Władysław Żmuda-Trzebiatowski. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
 
 **19 VI 1921** — Dwie dziewczyny porzucają worek wełny. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
+
+**21 VII 1922** — Niemiecka część gminy trafia do powiatu miasteckiego. [68](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77331289/page/n6)
 
 **20 II 1924** — Pogrzeb nauczyciela Juliusza Kiedrowskiego. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1924_051)
 
@@ -407,6 +463,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1938** — Pismo straży granicznej o karczmarzu przemytniku. [44](https://polona.pl/preview/c3d647f9-202c-4feb-bd0b-7398329e9b0f)
 
 **1 IX 1939** — Kwasucki wysadza most w Upiłce. [39](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-lakie/alojzy-kwasucki)
+
+**1941** — Komisja szuka kandydatów na niemiecką listę narodową. [49](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-27.pdf)
 
 **V–VI 1945** — Rosjanie zabierają ciała swoich żołnierzy. [40](https://kurierbytowski.com.pl/artykul/w-lakiem-odkryto-ludzkie/1105409)
 
@@ -509,7 +567,7 @@ Szukaj zestawu *Lonken, Kreis Schlochau* albo *Adlig Lonken*. Samo *Lonken* nie 
 
 Katolicy należeli do parafii w Borzyszkowach, ewangelicy według spisów z 1885, 1895 i 1905 roku do Tuchomia, a w 1910 roku do Kramarzyn. Urząd stanu cywilnego był w Brzeźnie Szlacheckim, po niemiecku *Briesen*. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Częste nazwiska mają tu dwie części: Żmuda Trzebiatowski, Depka Prądzyński, Szada Borzyszkowski. Warto szukać pod każdą osobno. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) Teofil Cichosz opisał przedwojenną wieś dom po domu, z przydomkami rodzin. [47](https://web.archive.org/web/20090228125110/http://www.najigoche.kaszuby.pl:80/artykul/artykul=489,szlacheckie-lakie-czesc-i/) [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/)
 
-Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [54](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [55](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -537,7 +595,7 @@ W 1874 roku stała się gminą razem z Łąkiem. [14](https://www.digitale-sa
 
 ### Borowy Młyn (Heidemühl)
 
-Od 1492 roku Łąkie miało tu wozić zboże. [49](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Od 1492 roku Łąkie miało tu wozić zboże. [50](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Jeruzalem (Jeruzalem)
 
@@ -553,7 +611,7 @@ Na drodze do tej wsi żołnierze zatrzymali w 1921 roku dwie przemycane świni
 
 ### Jezioro ze zdjęcia ()
 
-Stąd jest zdjęcie na górze strony. [52](https://commons.wikimedia.org/wiki/File:Ma%C5%82y_zbiornik_wodny_w_pobli%C5%BCu_wsi_Brze%C5%BAno_Szlacheckie_-_panoramio.jpg)
+Stąd jest zdjęcie na górze strony. [53](https://commons.wikimedia.org/wiki/File:Ma%C5%82y_zbiornik_wodny_w_pobli%C5%BCu_wsi_Brze%C5%BAno_Szlacheckie_-_panoramio.jpg)
 
 **Kroniki okolicy** [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Starzno](https://adamzorib.github.io/starzno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Koczała](https://adamzorib.github.io/koczala/) · [Żychce](https://adamzorib.github.io/zychce/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -563,11 +621,11 @@ Idziemy od dawnej granicy, przez wieś, do Jeruzalem i Betlejem. Część miejs
 
 ### Granica (C 134)
 
-Tu droga dochodziła do granicy z Niemcami. Słupek miał numer C 134. [50](http://igrek.amzp.pl/TK25_1969)
+Tu droga dochodziła do granicy z Niemcami. Słupek miał numer C 134. [51](http://igrek.amzp.pl/TK25_1969)
 
 ### Tebowizna (Gut Lonken)
 
-Mapa ma tu dwa podpisy. Wyżej „Gut Lonken”, czyli majątek Łąkie, a zaraz pod nim „Tebowizna”. [50](http://igrek.amzp.pl/TK25_1969) Druga nazwa została do dziś. [51](https://www.openstreetmap.org/#map=14/54.0286/17.2917)
+Mapa ma tu dwa podpisy. Wyżej „Gut Lonken”, czyli majątek Łąkie, a zaraz pod nim „Tebowizna”. [51](http://igrek.amzp.pl/TK25_1969) Druga nazwa została do dziś. [52](https://www.openstreetmap.org/#map=14/54.0286/17.2917)
 
 ### Młyn (Lonkenmühle)
 
@@ -579,11 +637,11 @@ Stoi od 1926 roku. Obok rosły brzozy, po jednej za każdego poległego. [30](h
 
 ### Jezioro Wiejskie (Gr. Dorfsee)
 
-Duże jezioro tuż przy wsi. [50](http://igrek.amzp.pl/TK25_1969) [51](https://www.openstreetmap.org/#map=14/54.0286/17.2917)
+Duże jezioro tuż przy wsi. [51](http://igrek.amzp.pl/TK25_1969) [52](https://www.openstreetmap.org/#map=14/54.0286/17.2917)
 
 ### Jeruzalem i Betlejem (Jeruzalem)
 
-Betlejem leżało zaraz za Jeruzalem, trochę dalej na południe. W 2001 roku były tam tylko ruiny. [50](http://igrek.amzp.pl/TK25_1969) [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783)
+Betlejem leżało zaraz za Jeruzalem, trochę dalej na południe. W 2001 roku były tam tylko ruiny. [51](http://igrek.amzp.pl/TK25_1969) [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783)
 
 ## Lonken, Kreis Schlochau
 
@@ -743,35 +801,65 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 48. [Teofil Cichosz, Szlacheckie Łąkie (część II), „Naji Gochë” nr 7, marzec–kwiecień 2002](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/) · PL  
    Szkoła, polegli w II wojnie, szesnastu Józefów Żmuda Trzebiatowskich, sołtys Bernard Kapiszka — Sprawdzono ze źródłem · XII 2026
 
-49. [Documenta Capitaneatus Slochoviensis, wyd. P. Panske, Toruń 1935](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+49. [Włodzimierz Jastrzębski, Powiat chojnicki w latach II wojny światowej, „Zeszyty Chojnickie” nr 27, 2012](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-27.pdf) · PL  
+   S. 16: komisja z Borowego Młyna z 1941 r. wskazuje w okolicznych wsiach, także w Łąkiem, kandydatów na niemiecką listę narodową — Sprawdzono ze źródłem · XII 2026
+
+50. [Documenta Capitaneatus Slochoviensis, wyd. P. Panske, Toruń 1935](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
    Nr 4, s. 4–5: 18 XII 1492, przywilej dla młyna braci Roggenbucke. Lista ośmiu wsi, które muszą tam mleć zboże, wśród nich Łąkie. — Odczyt ze skanu · XII 2026
 
-50. [Meßtischblatt 1∶25 000, arkusz 1969 Kremerbruch, 1939](http://igrek.amzp.pl/TK25_1969) · MAPA  
+51. [Meßtischblatt 1∶25 000, arkusz 1969 Kremerbruch, 1939](http://igrek.amzp.pl/TK25_1969) · MAPA  
    Wieś, jeziora, młyn, dwór, Tebowizna, Rokitniki, Jeruzalem i Betlejem, linia granicy ze słupkami od C 129 do C 146. Mapa okolicy jest złożona z tego arkusza i z arkuszy 1970 Borczyskowo (1940), 2069 Eisenbrück (1940) i 2070 Liepnitz (1944). — Sprawdzono ze źródłem · XII 2026
 
-51. [OpenStreetMap, mapa Łąkiego i okolicy](https://www.openstreetmap.org/#map=14/54.0286/17.2917) · MAPA  
+52. [OpenStreetMap, mapa Łąkiego i okolicy](https://www.openstreetmap.org/#map=14/54.0286/17.2917) · MAPA  
    Dzisiejsze nazwy jezior i osad, kościół, kapliczka i pomnik poległych, naniesione przez wolontariuszy. © autorzy OpenStreetMap, licencja ODbL. — Sprawdzono ze źródłem · XII 2026
 
-52. [Jezioro koło Brzeźna Szlacheckiego, fotografia: geo573, Wikimedia Commons, licencja CC BY 3.0](https://commons.wikimedia.org/wiki/File:Ma%C5%82y_zbiornik_wodny_w_pobli%C5%BCu_wsi_Brze%C5%BAno_Szlacheckie_-_panoramio.jpg) · FOTO  
+53. [Jezioro koło Brzeźna Szlacheckiego, fotografia: geo573, Wikimedia Commons, licencja CC BY 3.0](https://commons.wikimedia.org/wiki/File:Ma%C5%82y_zbiornik_wodny_w_pobli%C5%BCu_wsi_Brze%C5%BAno_Szlacheckie_-_panoramio.jpg) · FOTO  
    Zdjęcie z 17 lipca 2010 roku. Kadr przycięty. Miejsce leży trzy kilometry na zachód od Łąkiego. — Sprawdzono ze źródłem · XII 2026
 
-53. [Słupek graniczny C 173 w Nowym Brzeźnie, fotografia: YazJazz, 20 kwietnia 2019, Wikimedia Commons, licencja CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Nowe_Brze%C5%BAno_-_s%C5%82upek_graniczny.jpg) · FOTO  
+54. [Słupek graniczny C 173 w Nowym Brzeźnie, fotografia: YazJazz, 20 kwietnia 2019, Wikimedia Commons, licencja CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Nowe_Brze%C5%BAno_-_s%C5%82upek_graniczny.jpg) · FOTO  
    Kopia słupka z tej samej granicy, postawiona w 2018 roku, około pięciu kilometrów na zachód od Łąkiego. — Sprawdzono ze źródłem · XII 2026
 
-54. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+55. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
 
-55. [Program opieki nad zabytkami powiatu bytowskiego na lata 2023–2026](https://powiatbytowski.pl/files/file_add/download/236_program-opieki-nad-zabytkami-2023-2026.pdf) · PL  
+56. [Program opieki nad zabytkami powiatu bytowskiego na lata 2023–2026](https://powiatbytowski.pl/files/file_add/download/236_program-opieki-nad-zabytkami-2023-2026.pdf) · PL  
    Wykaz zabytków gminy Lipnica: chałupy, stodoły, piwnice, młyny, kościoły i cmentarze. — Sprawdzono ze źródłem · XII 2026
 
-56. [Lista produktów tradycyjnych, „Kiszka kaszubska”, Ministerstwo Rolnictwa i Rozwoju Wsi](https://www.gov.pl/web/rolnictwo/kiszka-kaszubska-cziszka-kaszebska) · PL  
+57. [Lista produktów tradycyjnych, „Kiszka kaszubska”, Ministerstwo Rolnictwa i Rozwoju Wsi](https://www.gov.pl/web/rolnictwo/kiszka-kaszubska-cziszka-kaszebska) · PL  
    Wpis z 28 II 2006. Potrawa z Gochów, powiedzenia o zającu i gryce. — Sprawdzono ze źródłem · XII 2026
 
-57. [R. Schultz, Bericht über die botanische Erforschung des Kreises Schlochau, w: Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg 31, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174) · DE  
+58. [R. Schultz, Bericht über die botanische Erforschung des Kreises Schlochau, w: Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg 31, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174) · DE  
    S. 6 (obraz 174): gleby, uprawy i chleb z ziemniaków w powiecie. S. 9 (obraz 177): podziękowanie dla dziedzica Puttkamera, „Adl. Lonken”. — Odczyt ze skanu · XII 2026
 
-58. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+59. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 149 wpisów z miejscem Lonken albo Adlig Lonken, Kreis Schlochau, 129 różnych nazwisk z imieniem, 34 ze słowem „tot”. Także z przekręconą nazwą, na przykład Adlig Lanken. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+60. [Pruska Izba Posłów, 12. kadencja, III sesja 1876, druk nr 95: sprawozdanie komisji o zmianie granic powiatów, Berlin, 11 III 1876](https://www.digitale-sammlungen.de/de/view/bsb11327885?page=1251) · DE  
+   Prośba mieszkańców Adl. Briesen, żeby Peterkau, Adl. Briesen i Adl. Lonken przyłączyć do powiatu Rummelsburg albo Bütow — Odczyt ze skanu · XII 2026
+
+61. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) · DE  
+   Obrazy 898–900: okręg wyborczy nr 82. Lonken ma według skargi 825 mieszkańców, według komisji 838, i głosuje w Briesen. Obrazy 85–86: kandydaci, głosy i wniosek komisji. — Odczyt ze skanu · XII 2026
+
+62. [„Stettiner Zeitung”, nr 163, 14 IV 1899](https://archive.org/details/jbc.bj.uj.edu.pl.0165_NDIGCZAS042923_110126530/page/n1) · DE  
+   Dary dla kościołów, wśród nich dar pani Puttkammer z Adl. Lonken dla kościoła w Gr. Tuchen — Odczyt ze skanu · XII 2026
+
+63. [„Der Gesellige”, Grudziądz, nr 252, 26 X 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_252_259496/page/n2) · DE  
+   Pieniądze pomorskiego synodu na budowy kościelne: „Adl.-Lonken (Kapellenbau) 3000” — Odczyt ze skanu · XII 2026
+
+64. [„Der Gesellige”, Grudziądz, nr 232, 4 X 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_232_260910/page/n4) · DE  
+   Wiadomość z Chojnic z 1 października: święto strzelców w lesie koło Adl. Lonken, bójka i wyroki — Odczyt ze skanu · XII 2026
+
+65. [„Der Gesellige”, Grudziądz, nr 243, X 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_243_260921/page/n1) · DE  
+   Proces w Chojnicach o zamieszki w Czersku 22 kwietnia 1900 roku: okrzyki, piosenka, wyroki — Odczyt ze skanu · XII 2026
+
+66. [Hep-Hep-Krawalle, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Hep-Hep-Krawalle) · DE  
+   Napady na Żydów w 1819 roku i pochodzenie ich nazwy — Opracowanie wtórne · odczyt XII 2026
+
+67. [Konitzer Mordaffäre, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) · DE  
+   Śmierć Ernsta Wintera w 1900 roku, zmyślone oskarżenie Żydów o mord rytualny i napady na nich w okolicy Chojnic. Sprawcy nie ustalono. — Opracowanie wtórne · odczyt XII 2026
+
+68. [„Preußische Gesetzsammlung” 1922, nr 28, s. 171–173](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77331289/page/n6) · DE  
+   Ustawa z 21 lipca 1922 roku, „Gesetz über die Neuordnung der kommunalen Verfassung und Verwaltung in der Ostmark”. Działa wstecz od 1 lipca 1922 (§ 21, s. 177). S. 173: „Restgemeinden Adl. Briesen und Adl. Lonken” przechodzą do powiatu Rummelsburg. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
