@@ -356,6 +356,10 @@ W 1938 roku w Łąkiem były trzy karczmy. Jeden z karczmarzy przemycał z 
 
 Fragmenty notatki z „Czatów”, pisma straży granicznej. Nazwiska pominęliśmy. [44](https://polona.pl/preview/c3d647f9-202c-4feb-bd0b-7398329e9b0f)
 
+### Droga przez wieś
+
+Latem 1939 roku budowano drogę z [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/) przez Łąkie do Borzyszków. W planie było dziewięć tysięcy metrów kwadratowych bruku. Codziennie pracowało 75 ludzi. Budowa miała kosztować 22 tysiące złotych. [91](https://archive.org/details/kpbc.umk.pl.publikacja39175_186351/page/n8) Czy zdążono ją skończyć przed wojną, nie wiemy.
+
 ## 1939–1946 · Czterej Tandeccy
 
 Na pomniku w Łąkiem jest 39 nazwisk z drugiej wojny. To więcej niż z pierwszej. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
@@ -533,6 +537,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 IV 1938** — Strażnicy z Łąkiego zatrzymują około 34 robotników. [90](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/czeslaw-chludzinski)
 
 **IX 1938** — Pismo straży granicznej o karczmarzu przemytniku. [44](https://polona.pl/preview/c3d647f9-202c-4feb-bd0b-7398329e9b0f)
+
+**VIII 1939** — Budowa drogi z Brzeźna przez Łąkie do Borzyszków. [91](https://archive.org/details/kpbc.umk.pl.publikacja39175_186351/page/n8)
 
 **1 IX 1939** — Kwasucki wysadza most w Upiłce. [39](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-lakie/alojzy-kwasucki)
 
@@ -1002,6 +1008,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [Andrzej Szutowicz, Kmicic z Brzeźna Szlacheckiego, strona Straż Graniczna Brzeźno, 1 lutego 2020](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/czeslaw-chludzinski) · PL  
    Opracowanie o komisariacie w Brzeźnie w latach 1933–1939. — Odczyt strony · XII 2026
+
+91. [Dziennik Bydgoski, 2 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39175_186351/page/n8) · PL  
+   S. 9: roboty publiczne w powiecie chojnickim, w tym droga Brzeźno, Łąkie, Borzyszkowy i osuszanie łąk. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
