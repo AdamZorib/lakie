@@ -50,9 +50,9 @@ W 1772 roku przyszli Prusacy i spisali wieś. Dzieliła się na 11 części. 
 
 ### Mikołaj, który nie dał znaku życia
 
-Mikołaj Aubrecht-Prądzyński był synem Józefa, dawnego właściciela jednej z części Łąkiego. Urodził się między 1740 a 1750 rokiem. W ósmym roku życia opuścił dom. Trafił gdzieś na ziemie, które potem zajęła Rosja. W 1768 roku służył po polskiej stronie w konfederacji. Od tego czasu krewni w Prusach nie mieli od niego wiadomości. [77](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K563DHMZO4UKIFR7UMEHWEK6KM2MFQA2?issuepage=9)
+Mikołaj Aubrecht-Prądzyński był synem Józefa, dawnego właściciela jednej z części Łąkiego. Urodził się między 1740 a 1750 rokiem. W ósmym roku życia opuścił dom. Trafił gdzieś na ziemie, które potem zajęła Rosja. W 1768 roku służył po polskiej stronie w konfederacji. Gazeta nie podaje jej nazwy, ale najpewniej była to konfederacja barska, zawiązana w tym samym roku. Od tego czasu krewni w Prusach nie mieli od niego wiadomości. [77](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K563DHMZO4UKIFR7UMEHWEK6KM2MFQA2?issuepage=9)
 
-Krewni chcieli przejąć to, co do niego należało. W grudniu 1809 roku sąd wyższy Prus Zachodnich napisał więc wezwanie, a w czerwcu 1810 roku wydrukowała je gazeta z Hamburga. Mikołaj miał się zgłosić najpóźniej 26 grudnia 1810 roku. Inaczej sąd uzna go za zmarłego. [77](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K563DHMZO4UKIFR7UMEHWEK6KM2MFQA2?issuepage=9) W 1768 roku zawiązała się konfederacja barska. Gazeta nie podaje jej nazwy, ale najpewniej chodzi o nią. Czy ktoś się zgłosił, nie wiemy.
+Krewni chcieli przejąć to, co do niego należało. W grudniu 1809 roku sąd wyższy Prus Zachodnich napisał więc wezwanie, a w czerwcu 1810 roku wydrukowała je gazeta z Hamburga. Mikołaj miał się zgłosić najpóźniej 26 grudnia 1810 roku. Inaczej sąd uzna go za zmarłego. [77](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K563DHMZO4UKIFR7UMEHWEK6KM2MFQA2?issuepage=9) Czy ktoś się zgłosił, nie wiemy.
 
 ## 1841–1874 · Wojsko, chuda świnia i zbiegły dziedzic
 
@@ -176,23 +176,23 @@ Opisała to historyczka Lidia Burzyńska-Wentland. Umieszcza Łąkie w powiecie
 
 W 1910 roku urzędnicy pytali o język. Polski podało 739 osób, niemiecki 125. W rubryce „kaszubski” jest zero. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W sąsiedniej Prądzonie było odwrotnie: 414 osób podało kaszubski, a polskiego nikt. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Pięć lat wcześniej zapisano tam 393 osoby z językiem polskim. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Ludzie nie zmienili mowy w pięć lat. Dużo zależało więc pewnie od tego, kto i jak pytał.
 
-A przecież cztery lata później językoznawca Friedrich Lorentz wydał długą kaszubską opowieść z Łąkiego. [20](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
+Cztery lata później językoznawca Friedrich Lorentz wydał długą kaszubską opowieść z Łąkiego. [20](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
 
 ### Rola dalej licha
 
-W książce ze spisem jest też wycena ziemi do podatku. Hektar w Łąkiem miał dawać średnio 1 markę i 20 fenigów czystego dochodu. W [Mosinach](https://adamzorib.github.io/mosiny/) pod Człuchowem prawie osiem marek. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Krzyżacy mieli rację. Niektórzy sąsiedzi mieli jeszcze gorzej: w Lipnicy było to 80 fenigów. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+W książce ze spisem z 1910 roku jest też wycena ziemi do podatku. Hektar w Łąkiem miał dawać średnio 1 markę i 20 fenigów czystego dochodu. W [Mosinach](https://adamzorib.github.io/mosiny/) pod Człuchowem prawie osiem marek. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Niektórzy sąsiedzi mieli jeszcze gorzej: w Lipnicy było to 80 fenigów. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 Na Gochach żartowano z takiej ziemi. Mówiono, że zając nie schowa się tam nawet w dojrzałym zbożu, bo zawsze widać mu uszy. Lepiej rosła gryka, ale i ona, jak mawiał stary młynarz Bielawa z Chamer Młyna, dobrze udaje się tylko co siódmy rok. Z kaszy, ziemniaków, boczku i cebuli robiono kiszkę kaszubską. Od 2006 roku jest na liście produktów tradycyjnych. [57](https://www.gov.pl/web/rolnictwo/kiszka-kaszubska-cziszka-kaszebska)
-
-### Bajka z Łąkiego
-
-Opowiadał ją 32-letni gospodarz. Jego nazwiska Lorentz nie podał. To bajka o starym żołnierzu w podartym surducie i dziurawych butach. Podstępem wyciąga pieniądze od Żyda, a do króla idzie w jego pożyczonym surducie i na jego koniu. „Chodź tylko, żeby pan król nie czekał za długo”, pogania go poszkodowany. Król wierzy żołnierzowi. Żołnierz zostaje u niego i służy mu wiele lat. [20](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
-
-Ofiarą tego żartu jest Żyd, bo bajka niesie dawne uprzedzenie. Lorentz wydał ją jako próbkę kaszubskiej mowy. Dzięki temu wiemy, jak w Łąkiem opowiadano po kaszubsku.
 
 ### Chłopiec z wody
 
 4 lipca 1913 roku tonął trzyletni synek robotnika Maliczewskiego. Uratowała go Antonina Szada-Borzyszkowska, gospodyni z Łąkiego. Potem go cuciła, aż się udało. Prezes rejencji pochwalił ją publicznie za „odwagę i zdecydowanie”. [17](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_218_168464/page/n5/mode/1up)
+
+### Bajka z Łąkiego
+
+Kaszubską bajkę, którą Friedrich Lorentz wydał w 1914 roku, opowiadał 32-letni gospodarz. Jego nazwiska Lorentz nie podał. Bohaterem jest stary żołnierz w podartym surducie i dziurawych butach. Podstępem wyciąga pieniądze od Żyda, a do króla idzie w jego pożyczonym surducie i na jego koniu. „Chodź tylko, żeby pan król nie czekał za długo”, pogania go poszkodowany. Król wierzy żołnierzowi. Żołnierz zostaje u niego i służy mu wiele lat. [20](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
+
+Ofiarą tego żartu jest Żyd, bo bajka niesie dawne uprzedzenie. Lorentz wydał ją jako próbkę kaszubskiej mowy. Dzięki temu wiemy, jak w Łąkiem opowiadano po kaszubsku.
 
 ### „Prawie cała wieś leży w popiele”
 
@@ -202,15 +202,13 @@ W kwietniu 1914 roku w Łąkiem wybuchł wielki pożar. Spłonęło ponad trz
 
 „Posener Tageblatt” o pożarze. Powiat podano błędnie: wieś należała do człuchowskiego. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71068946/page/n2/mode/1up)
 
-Od czego się zaczęło i czy ktoś zginął, nie wiemy. Trzy i pół miesiąca później wybuchła wojna.
-
-### Serdeczna prośba
-
-Paliło się we wtorek, najpewniej 14 kwietnia. Najpierw stanęło w ogniu dziesięć budynków. Potem zajęło się dalsze dwadzieścia jeden. Większość była z drewna, pod słomą. Osiem sikawek długo nie dawało rady. [81](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JUCQIZHW644XPHPJDHMNELXQQO7BTFTG?issuepage=19)
+Paliło się we wtorek, najpewniej 14 kwietnia. Najpierw stanęło w ogniu dziesięć budynków. Potem zajęło się dalsze dwadzieścia jeden. Większość była z drewna, pod słomą. Osiem sikawek długo nie dawało rady. [81](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JUCQIZHW644XPHPJDHMNELXQQO7BTFTG?issuepage=19) Czy ktoś zginął, nie wiemy.
 
 W tych samych dniach nad wschodem Niemiec przechodziły gwałtowne burze. W Borzyszkowach, w kościele parafialnym Łąkiego, piorun zapalił jeden z ołtarzy. Ogień udało się ugasić. Berlińska gazeta podała to w środę, 15 kwietnia. [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JX5WQTGCYZMB2AFZKKCJA4SUTM5DO7II?issuepage=6) [75](https://diecezja-pelplin.pl/parafie/parafia-pw-swietego-marcina-z-tours-biskupa-i-wyznawcy-w-borzyszkowach/) Czy w Łąkiem też zaczęło się od burzy, nie wiemy. Żadna gazeta, którą znamy, o tym nie pisze.
 
-W maju Becher, naczelnik okręgu z [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/), ogłosił w berlińskiej gazecie „Serdeczną prośbę”. Podał dokładniejsze liczby: spłonęło 12 domów mieszkalnych i 21 budynków gospodarczych. Wiele rodzin nie miało gdzie mieszkać. Mebli nikt nie ubezpieczył, a „biedne” domy tylko na małe sumy. O mieszkańcach napisał, że są pracowici i skromni. Prosił czytelników o datki. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4) Te same liczby powtórzyła gazeta z Karlsruhe. [83](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LF2O65ANQGAYV64SJT7FN5D7DWUIFHWS?issuepage=2)
+### Serdeczna prośba
+
+W maju 1914 roku Becher, naczelnik okręgu z [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/), ogłosił w berlińskiej gazecie „Serdeczną prośbę”. Podał dokładniejsze liczby: spłonęło 12 domów mieszkalnych i 21 budynków gospodarczych. Wiele rodzin nie miało gdzie mieszkać. Mebli nikt nie ubezpieczył, a „biedne” domy tylko na małe sumy. O mieszkańcach napisał, że są pracowici i skromni. Prosił czytelników o datki. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4) Te same liczby powtórzyła gazeta z Karlsruhe. [83](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LF2O65ANQGAYV64SJT7FN5D7DWUIFHWS?issuepage=2)
 
 ![„Herzliche Bitte”](assets/u_prosba1914.webp)
 
@@ -238,7 +236,7 @@ W 1920 roku Łąkie znalazło się w Polsce. Zaraz potem wieś pokłóciła s
 
 ### Siedemnaście kartek
 
-29 sierpnia 1920 roku o czwartej po południu siedemnastu radnych wybierało sołtysa. Każdy na uboczu pisał nazwisko na kartce i wkładał ją do koperty. Kapiszka dostał dziesięć głosów, czyli wygrał. Dotychczasowy sołtys, Józef Ginter, nie dostał żadnego. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
+29 sierpnia 1920 roku o czwartej po południu siedemnastu radnych wybierało sołtysa. Każdy na uboczu pisał nazwisko na kartce i wkładał ją do koperty. Kapiszka dostał dziesięć głosów, czyli wygrał. Dotychczasowy sołtys, Józef Ginter, nie dostał żadnego. W dokumentach pisano go też Günter. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
 
 Wójt Augustyn Kiedrowski z [Brzeźna](https://adamzorib.github.io/brzezno-szlacheckie/#wojt1920) napisał jednak do starosty, że Kapiszka „nie potrafi nawet dobrze pisać po polsku”. Ginter rządził wsią 28 lat, i to „sumiennie i dobrze”. Starosta posłuchał wójta i mianował Gintra. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
 
@@ -284,9 +282,9 @@ Po polsku: reszty gmin Brzeźno Szlacheckie i Łąkie. Kawałek ustawy, która 
 
 ### Wzór nauczyciela
 
-20 lutego 1924 roku pochowano w Borzyszkowach Juliusza Kiedrowskiego. Uczył w Łąkiem około pięćdziesięciu lat. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1924_051) To ten sam Kiedrowski, który jest w spisie szkół z 1887 roku. [16](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) W styczniu 1912 roku nauczyciel von Kiedrowski z Łąkiego, najpewniej on, dostał od króla Prus odznaczenie. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OHUBIAWDZNR2W3DPO5OH22OFNJRUFG2G?issuepage=10) Po 1920 roku prawie wszyscy nauczyciele z okolicy wyjechali do Niemiec. On został. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1924_051)
+20 lutego 1924 roku pochowano w Borzyszkowach Juliusza Kiedrowskiego. Uczył w Łąkiem około pięćdziesięciu lat. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1924_051) To ten sam Kiedrowski, który jest w spisie szkół z 1887 roku. [16](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) W styczniu 1912 roku nauczyciel von Kiedrowski z Łąkiego, najpewniej on, dostał od króla Prus odznaczenie. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OHUBIAWDZNR2W3DPO5OH22OFNJRUFG2G?issuepage=10) Po 1920 roku prawie wszyscy nauczyciele z okolicy wyjechali do Niemiec. On został. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1924_051)
 
-W każdą niedzielę, w największy upał i w zimową niepogodę, ludzie widzieli, jak idzie pieszo do kościoła w Borzyszkowach. Gazeta zatytułowała wspomnienie o nim „Wzór nauczyciela”. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1924_051)
+W każdą niedzielę, w największy upał i w zimową niepogodę, ludzie widzieli, jak idzie pieszo do kościoła w Borzyszkowach. Gazeta zatytułowała wspomnienie o nim „Wzór nauczyciela”. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1924_051) W grudniu 1925 roku w szkole było 90 dzieci i dwóch nauczycieli. [43](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9)
 
 ![„Wzór nauczyciela”](assets/nauczyciel-1924.webp)
 
@@ -300,7 +298,7 @@ Wyrok gazeta podała dopiero w marcu 1926 roku. Pięć dni aresztu i 18 tysi�
 
 ### Brzoza za każdego
 
-Na pomniku są nazwiska 32 mieszkańców Łąkiego, którzy zginęli na pierwszej wojnie. Służyli w niemieckim wojsku. W 1926 roku wieś postawiła im pomnik, już w Polsce. Wymyślił to Stanisław Karpus, kierownik szkoły. Miał najwyżej 22 lata. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
+W 1926 roku, już w Polsce, wieś postawiła pomnik 32 mieszkańcom, którzy zginęli na pierwszej wojnie. Służyli w niemieckim wojsku. Wymyślił to Stanisław Karpus, kierownik szkoły. Miał najwyżej 22 lata. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
 
 Poświęcono go w lipcu. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470) Dokładnego dnia nie znamy. Gazeta opisała uroczystość 23 lipca. Od południa przybywały delegacje z okolicznych parafii. Pomnik poświęcił ksiądz Tychnowski z Borzyszków. Mówił nauczyciel Molski. „Matki, wdowy i sieroty do głębi były wzruszone a tu i ówdzie odezwał się szloch”. Grała miejscowa orkiestra, śpiewały dzieci. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470)
 
@@ -374,7 +372,7 @@ Potem Kwasucki szedł z żołnierzami na wschód. Niemcy strzelali. Schował si
 
 W 1941 roku w Borowym Młynie powstała komisja z miejscowych Niemców. Chodziła po okolicznych wsiach, także po Łąkiem. Wybierała Polaków, których chciała wpisać na niemiecką listę narodową. Potem spotkał się z nimi niemiecki starosta z Chojnic. Namawiał, a opornym groził obozem koncentracyjnym. Część ludzi uległa. [49](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-27.pdf) Ilu z Łąkiego, nie wiemy.
 
-### Jedno nazwisko
+### Polegli w dwóch wojskach
 
 W Prusach Zachodnich Niemcy brali miejscowych do swojego wojska. Dwudziestu ludzi z Łąkiego zginęło na froncie wschodnim, pięciu na zachodzie. Dwaj inni zginęli jako polscy żołnierze, w dywizji pancernej. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
 
@@ -384,13 +382,13 @@ Na liście jest czterech Tandeckich. Leon zginął na froncie wschodnim w 1944�
 
 Augusta Rutza zastrzelił w 1944 roku w Łąkiem żandarm. Bronisław Rutz zginął w tym samym roku w obozie Stutthof. Inni zginęli w Potulicach, w partyzantce i na robotach. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
 
-Koniec wojny nie zakończył umierania. Antoni Lemańczyk i Edmund Myszka zmarli w 1946 roku na Uralu, wywiezieni przez Rosjan. Trzynastoletni chłopiec znalazł zapalnik. Wybuch go zranił. Lekarz nie zdołał pomóc. Chłopiec zmarł 2 czerwca 1945 roku. Też jest na pomniku. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
+Antoni Lemańczyk i Edmund Myszka zmarli w 1946 roku na Uralu, wywiezieni przez Rosjan. Trzynastoletni chłopiec znalazł zapalnik. Wybuch go zranił. Lekarz nie zdołał pomóc. Chłopiec zmarł 2 czerwca 1945 roku. Też jest na pomniku. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
 
 ### Pomnik, który sam budował
 
 Antoni Lemańczyk podpisał w 1920 roku protest przeciw sołtysowi. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf) W 1926 roku pomagał stawiać pomnik poległym. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) Sześć lat później spłonęły mu dom, chlew i stodoła. [36](https://archive.org/details/kpbc.umk.pl.publikacja32103_191275) W 1946 roku zmarł na zesłaniu na Uralu. Jego nazwisko jest dziś na tym samym pomniku. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
 
-Że za każdym razem chodzi o jednego człowieka, to nasz wniosek. Teofil Cichosz wspomina Antoniego Lemańczyka, sąsiada Ollików. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/) W 1932 roku ogień przeszedł od Lemańczyka właśnie na zagrodę Olika. [36](https://archive.org/details/kpbc.umk.pl.publikacja32103_191275) Cichosz pisze jednak, że Lemańczyk zaginął w czasie frontu, w 1945 roku. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/)
+Że za każdym razem chodzi o jednego człowieka, to nasz wniosek. Teofil Cichosz wspomina Antoniego Lemańczyka, sąsiada Olików (pisze „Ollik”). [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/) W 1932 roku ogień przeszedł od Lemańczyka właśnie na zagrodę Olika. [36](https://archive.org/details/kpbc.umk.pl.publikacja32103_191275) Cichosz pisze jednak, że Lemańczyk zaginął w czasie frontu, w 1945 roku. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/)
 
 ## Od 1945 · Nie chcą mieszkać w Jeruzalem
 
@@ -410,7 +408,7 @@ Po wojnie granica przesunęła się daleko na zachód. Łąkie przestało być w
 
 ### Z gęsią wodę pić
 
-Ksiądz Bernard Sychta zapisywał, jak mówią Kaszubi. Pierwszy tom jego słownika wyszedł w 1967 roku. Z Łąkiego jest tam powiedzenie: „Z tobą gadać, a z gęsią wodę pić”. [69](https://archive.org/details/sychta-sgk/Sychta_SGK_1) Rok później, w drugim tomie, znalazł się żart z imienia: „Józka kluska bez powróska”. [70](https://archive.org/details/sychta-sgk/Sychta_SGK_2) Po polsku podajemy je w naszym przekładzie. Przed wojną szesnastu ojców rodzin nazywało się tu tak samo: Józef Żmuda Trzebiatowski. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/)
+Ksiądz Bernard Sychta zapisywał, jak mówią Kaszubi. Pierwszy tom jego słownika wyszedł w 1967 roku. Z Łąkiego jest tam powiedzenie: „Z tobą gadać, a z gęsią wodę pić”. [69](https://archive.org/details/sychta-sgk/Sychta_SGK_1) Rok później, w drugim tomie, znalazł się żart z imienia: „Józka kluska bez powróska”. [70](https://archive.org/details/sychta-sgk/Sychta_SGK_2) Po polsku podajemy je w naszym przekładzie. O tym, ilu było tu Józefów, piszemy przy szesnastu Józefach.
 
 Trzech mieszkańców Łąkiego miało to samo nazwisko, więc każdy dostał przezwisko. Jeden był „z wąsem”. [71](https://archive.org/details/sychta-sgk/Sychta_SGK_3) Słownik zachował też nazwy miejsc. Rozległe łąki nazywano Redą, [72](https://archive.org/details/sychta-sgk/Sychta_SGK_4) a jedno z wybudowań Tebowizną. [73](https://archive.org/details/sychta-sgk/Sychta_SGK_5)
 
@@ -424,7 +422,7 @@ Mieszkańcy nie lubili tej nazwy. Woleli mówić, że mieszkają na Wybudowaniu 
 
 ### Nowy kamień
 
-W 2006 roku mieszkańcy odnowili pomnik ze swoich składek. Dopisali tych, którzy zginęli w drugiej wojnie. Odsłonięto go 11 listopada. Przyniesiono też stary sztandar wojaków z Borzyszków. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) Najpewniej to z nim wojacy szli przez wieś w lipcu 1926 roku. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470) W niszy znowu stoi Matka Boska. Brzóz już nie ma. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
+W 2006 roku mieszkańcy odnowili pomnik ze swoich składek. Dopisali tych, którzy zginęli w drugiej wojnie. Odsłonięto go 11 listopada. Przyniesiono też stary sztandar wojaków z Borzyszków. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) Najpewniej to z nim wojacy szli przez wieś w lipcu 1926 roku. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470) W niszy stoi Matka Boska. Brzóz już nie ma. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
 
 ### Dziś
 
@@ -462,8 +460,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 VI 1810** — Sąd szuka przez gazetę Mikołaja Aubrecht-Prądzyńskiego. [77](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K563DHMZO4UKIFR7UMEHWEK6KM2MFQA2?issuepage=9)
 
-**1841** — Remigius Rowinski zostaje nauczycielem. [7](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=850)
-
 **IX 1849** — Gazeta pisze o wojsku w „Lonken” i sześciu aresztowanych. Mogło chodzić o Łękinię. [9](https://www.digitale-sammlungen.de/de/view/bsb10487655?page=910)
 
 **21 IX 1865** — Termin licytacji majątku Petrowa, wycenionego na 12 083 talary. [78](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5TM42NYAMMSF426ZZIBKMFUKIESXJ224?issuepage=8)
@@ -478,8 +474,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1876** — Prośba o przeniesienie Łąkiego do powiatu miasteckiego. [60](https://www.digitale-sammlungen.de/de/view/bsb11327885?page=1251)
 
-**IX 1883** — Gazeta podaje sprawę o prawo do połowu ryb. [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VJAE6OUII672ELT3X44KHRG4CFQ562K5?issuepage=6)
-
 **VI 1885** — Mistrz rybacki Lietz skazany w Chojnicach. [15](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr137/page/n2/mode/1up)
 
 **1887** — Dwie klasy i dwaj nauczyciele. [16](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
@@ -488,15 +482,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XII 1890** — Łąkie głosuje w Brzeźnie Szlacheckim. [61](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
 
-**III 1891** — Ogłoszenie o podziale ziemi kowala i bagna. [80](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2YJSXGLWHMYTZZU7XBZ3LBP37OYY7QR?issuepage=15)
-
 **X 1899** — 3000 marek na budowę kaplicy ewangelickiej. [63](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_252_259496/page/n2)
 
 **5 VI 1900** — Po święcie strzelców żydowski pomocnik sklepowy zostaje raniony nożem. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_232_260910/page/n4)
 
 **5 XI 1906** — Wybucha strajk szkolny, najpewniej w tym Łąkiem. [74](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf)
-
-**I 1912** — Nauczyciel von Kiedrowski dostaje odznaczenie. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OHUBIAWDZNR2W3DPO5OH22OFNJRUFG2G?issuepage=10)
 
 **4 VII 1913** — Antonina Szada-Borzyszkowska ratuje tonącego chłopca. [17](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_218_168464/page/n5/mode/1up)
 
@@ -504,11 +494,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1914** — Pożar. Płonie 12 domów i 21 budynków gospodarczych. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4)
 
-**IV 1914** — Piorun zapala jeden z ołtarzy w kościele w Borzyszkowach. [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JX5WQTGCYZMB2AFZKKCJA4SUTM5DO7II?issuepage=6)
-
 **6 V 1914** — Naczelnik okręgu prosi o datki dla pogorzelców. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4)
 
 **1914–1919** — Listy strat z wojny. Przy 34 nazwiskach słowo „nie żyje”. [59](https://doi.org/10.5281/zenodo.18330751)
+
+**1920** — Łąkie jest już w Polsce. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
 
 **29 VIII 1920** — Wybory sołtysa. Wygrywa Kapiszka. [27](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
 
@@ -544,6 +534,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1941** — Komisja szuka kandydatów na niemiecką listę narodową. [49](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-27.pdf)
 
+**1944** — Żandarm zabija w Łąkiem Augusta Rutza. Bronisław Rutz ginie w Stutthofie. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
+
 **V–VI 1945** — Rosjanie zabierają ciała swoich żołnierzy. [40](https://kurierbytowski.com.pl/artykul/w-lakiem-odkryto-ludzkie/1105409)
 
 **1954** — Łąkie i Brzeźno w jednej gromadzie. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1954_012)
@@ -553,8 +545,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 XII 2001** — Gazeta pisze o Jeruzalem i Betlejem. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783)
 
 **11 XI 2006** — Odnowiony pomnik. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
-
-**II 2020** — Gazeta pisze o pieniądzach na przebudowę drogi przez Łąkie. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66663)
 
 **XI 2020** — Przy pomniku koparka odsłania mogiłę. [40](https://kurierbytowski.com.pl/artykul/w-lakiem-odkryto-ludzkie/1105409)
 
