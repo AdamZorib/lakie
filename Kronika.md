@@ -216,6 +216,8 @@ Po polsku: serdeczna prośba. Naczelnik okręgu Becher prosi w gazecie o datki
 
 Ile pieniędzy przysłano, nie wiemy.
 
+Osiem lat wcześniej wielki pożar był w Borzyszkowach. Na początku kwietnia 1906 roku berlińska gazeta podała, że gospodarz Gliniecki stracił wszystkie budynki i kilka sztuk bydła. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPU4NSQFC5AKXLEMOJFXN4Z4QTIHL423?issuepage=9)
+
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 149 wpisów z miejscem Lonken albo Adlig Lonken w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Adlig Lanken. To 129 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 34 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [59](https://doi.org/10.5281/zenodo.18330751)
@@ -976,6 +978,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [Vossische Zeitung, Berlin, 29 IX 1849](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4VCPM7JFYQS6KXU3SM3FVE3KJCCFEFTK?issuepage=5) · DE  
    obszerniejsza wiadomość o wojsku, nazwa wsi „Lanken” — Odczyt ze skanu · XII 2026
+
+87. [Deutsche Tageszeitung, 2 IV 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPU4NSQFC5AKXLEMOJFXN4Z4QTIHL423?issuepage=9) · DE  
+   S. 9: pożar zagrody Glinieckiego w Borzyszkowach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
