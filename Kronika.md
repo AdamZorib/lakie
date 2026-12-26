@@ -204,6 +204,8 @@ Od czego się zaczęło i czy ktoś zginął, nie wiemy. Trzy i pół miesiąc
 
 Paliło się we wtorek, najpewniej 14 kwietnia. Najpierw stanęło w ogniu dziesięć budynków. Potem zajęło się dalsze dwadzieścia jeden. Większość była z drewna, pod słomą. Osiem sikawek długo nie dawało rady. [81](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JUCQIZHW644XPHPJDHMNELXQQO7BTFTG?issuepage=19)
 
+W tych samych dniach nad wschodem Niemiec przechodziły gwałtowne burze. W Borzyszkowach, w kościele parafialnym Łąkiego, piorun zapalił jeden z ołtarzy. Ogień udało się ugasić. Berlińska gazeta podała to w środę, 15 kwietnia. [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JX5WQTGCYZMB2AFZKKCJA4SUTM5DO7II?issuepage=6) [75](https://diecezja-pelplin.pl/parafie/parafia-pw-swietego-marcina-z-tours-biskupa-i-wyznawcy-w-borzyszkowach/) Czy w Łąkiem też zaczęło się od burzy, nie wiemy. Żadna gazeta, którą znamy, o tym nie pisze.
+
 W maju Becher, naczelnik okręgu z [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/), ogłosił w berlińskiej gazecie „Serdeczną prośbę”. Podał dokładniejsze liczby: spłonęło 12 domów mieszkalnych i 21 budynków gospodarczych. Wiele rodzin nie miało gdzie mieszkać. Mebli nikt nie ubezpieczył, a „biedne” domy tylko na małe sumy. O mieszkańcach napisał, że są pracowici i skromni. Prosił czytelników o datki. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4) Te same liczby powtórzyła gazeta z Karlsruhe. [83](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LF2O65ANQGAYV64SJT7FN5D7DWUIFHWS?issuepage=2)
 
 ![„Herzliche Bitte”](assets/u_prosba1914.webp)
@@ -483,6 +485,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914** — Friedrich Lorentz drukuje bajkę z Łąkiego. [20](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
 
 **IV 1914** — Pożar. Płonie 12 domów i 21 budynków gospodarczych. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4)
+
+**IV 1914** — Piorun zapala jeden z ołtarzy w kościele w Borzyszkowach. [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JX5WQTGCYZMB2AFZKKCJA4SUTM5DO7II?issuepage=6)
 
 **6 V 1914** — Naczelnik okręgu prosi o datki dla pogorzelców. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4)
 
@@ -961,6 +965,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [Badische Presse, 9 V 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LF2O65ANQGAYV64SJT7FN5D7DWUIFHWS?issuepage=2) · DE  
    S. 2: te same liczby spalonych budynków. — Tekst rozpoznany maszynowo · XII 2026
+
+84. [Berliner Abendpost, 15 IV 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JX5WQTGCYZMB2AFZKKCJA4SUTM5DO7II?issuepage=6) · DE  
+   S. 6: skutki wiosennych burz, wśród nich pożar ołtarza w Borzyszkowach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
