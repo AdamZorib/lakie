@@ -56,7 +56,7 @@ Krewni chcieli przejąć to, co do niego należało. W grudniu 1809 roku sąd 
 
 ## 1841–1874 · Wojsko, chuda świnia i zbiegły dziedzic
 
-W tych latach dwa razy pisały o Łąkiem gazety z wielkich miast. Raz poszło o pensję nauczyciela, drugi raz o majątek bez drzwi i okien. [9](https://www.digitale-sammlungen.de/de/view/bsb10487655?page=910) [11](https://www.digitale-sammlungen.de/de/view/bsb10491241?page=343)
+W tych latach gazety z wielkich miast dwa razy pisały o „Lonken”. Raz poszło o pensję nauczyciela, drugi raz o majątek bez drzwi i okien. [9](https://www.digitale-sammlungen.de/de/view/bsb10487655?page=910) [11](https://www.digitale-sammlungen.de/de/view/bsb10491241?page=343)
 
 ### Wojsko w sprawie podwyżki
 
@@ -64,11 +64,13 @@ W 1841 roku posadę nauczyciela dostał tu na stałe Remigius Rowinski, katoli
 
 W 1849 roku nauczycielowi należała się podwyżka. Wieś nie chciała jej płacić. Odmawiała tak uparcie, że urzędnicy wezwali wojsko. Aresztowano sześć osób. „Na szczęście” nie trzeba było użyć broni, napisała 30 września gazeta z Magdeburga. [9](https://www.digitale-sammlungen.de/de/view/bsb10487655?page=910)
 
+Dzień wcześniej pisały o tym dwie gazety z Berlina. Jedna też ma nazwę „Lonken”. [85](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NAOVWIVQ5D7GZ7DIAC22IWGMK7TMYBOU?issuepage=4) Druga ma „Lanken”, a tak nazywała się [Łękinia](https://adamzorib.github.io/lekinia/). Podaje więcej szczegółów. Żołnierze z trudem złapali jednego z przywódców, Johanna Cziczewskiego. Po około trzech godzinach było po wszystkim i ludzie sami przynieśli pieniądze. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4VCPM7JFYQS6KXU3SM3FVE3KJCCFEFTK?issuepage=5) Wszystkie trzy gazety powtarzają najpewniej jedną wiadomość z biuletynu dla gazet. Dlatego nie da się powiedzieć, która nazwa jest prawdziwa.
+
 ![Wojsko w Lonken](assets/bunt-1849.webp)
 
 „Magdeburgische Zeitung” o gminie, która nie chciała dać nauczycielowi podwyżki. [9](https://www.digitale-sammlungen.de/de/view/bsb10487655?page=910)
 
-Kim były te osoby, nie wiemy. Gazeta nie podała też nazwiska nauczyciela ani tego, czy dostał swoje pieniądze.
+Kim były pozostałe osoby, nie wiemy. Nazwiska nauczyciela gazety też nie podały.
 
 ### Zaginiony dragon
 
@@ -426,7 +428,7 @@ Nie wiemy, czy w średniowieczu był tu kościół. Nie wiemy dokładnie, kiedy
 
 Historycy spierali się o najstarszy dokument. „Słownik geograficzny” z 1884 roku dał Łąkiemu przywilej z 1354 roku, a ten z 1374 przypisał [Łękini](https://adamzorib.github.io/lekinia/). [26](https://archive.org/details/slownik-5) Ksiądz Panske, który wydał oba dokumenty, uznał odwrotnie. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Idziemy za nim.
 
-Nie wiemy, kogo aresztowano w 1849 roku, dokąd uciekł Petrow i od czego zapaliła się wieś w 1914 roku. Strajk szkolny z 1906 roku znamy tylko z opracowania. Akt i gazet z tamtych lat sami nie czytaliśmy.
+Nie wiemy, czy wojsko z 1849 roku weszło do Łąkiego, czy do Łękini, dokąd uciekł Petrow i od czego zapaliła się wieś w 1914 roku. Strajk szkolny z 1906 roku znamy tylko z opracowania. Akt i gazet z tamtych lat sami nie czytaliśmy.
 
 ## Kalendarium
 
@@ -450,7 +452,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1841** — Remigius Rowinski zostaje nauczycielem. [7](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=850)
 
-**IX 1849** — Gazeta pisze o wojsku w Łąkiem i sześciu aresztowanych. [9](https://www.digitale-sammlungen.de/de/view/bsb10487655?page=910)
+**IX 1849** — Gazeta pisze o wojsku w „Lonken” i sześciu aresztowanych. Mogło chodzić o Łękinię. [9](https://www.digitale-sammlungen.de/de/view/bsb10487655?page=910)
 
 **21 IX 1865** — Termin licytacji majątku Petrowa, wycenionego na 12 083 talary. [78](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5TM42NYAMMSF426ZZIBKMFUKIESXJ224?issuepage=8)
 
@@ -707,7 +709,7 @@ Betlejem leżało zaraz za Jeruzalem, trochę dalej na południe. W 2001 roku 
 
 Łąkie, deutsch Lonken oder Adlig Lonken, wurde 1374 von Hochmeister Winrich von Kniprode an Petze von der Bryse verliehen. Weil der Acker „geringe“ war, gab man statt Pflugkorn nur einen Scheffel Hafer von jeder besetzten Hufe. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 gehörte das Dorf vielen kleinen Adelsfamilien. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n254/mode/1up) 1753 zählte man in der Pfarrei 245 Einwohner in Lonken. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
 
-1849 wurde Militär ins Dorf geschickt, weil die Schulgemeinde dem Lehrer die Gehaltszulage verweigerte. Sechs Personen wurden verhaftet. [9](https://www.digitale-sammlungen.de/de/view/bsb10487655?page=910) 1868 stand der Gutsbesitzer August Petrow in Berlin vor Gericht. Der Käufer hatte nur „ein mageres Schwein und etwas Stroh“ vorgefunden. [11](https://www.digitale-sammlungen.de/de/view/bsb10491241?page=343) Im April 1914 brannten 12 Wohnhäuser und 21 Wirtschaftsgebäude ab. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4)
+1849 wurde Militär ins Dorf geschickt, weil die Schulgemeinde dem Lehrer die Gehaltszulage verweigerte. Sechs Personen wurden verhaftet. [9](https://www.digitale-sammlungen.de/de/view/bsb10487655?page=910) Eine andere Zeitung nennt das Dorf allerdings „Lanken“. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4VCPM7JFYQS6KXU3SM3FVE3KJCCFEFTK?issuepage=5) 1868 stand der Gutsbesitzer August Petrow in Berlin vor Gericht. Der Käufer hatte nur „ein mageres Schwein und etwas Stroh“ vorgefunden. [11](https://www.digitale-sammlungen.de/de/view/bsb10491241?page=343) Im April 1914 brannten 12 Wohnhäuser und 21 Wirtschaftsgebäude ab. [82](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYZBE3SXBDUH36BIMGJ2YPKTYYLRYBUB?issuepage=4)
 
 Einwohner: 752 im Jahr 1871, 838 im Jahr 1885 und 865 im Jahr 1910. [21](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=175) [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Seit 1920 gehört Lonken zu Polen, 1921 waren es 720. [37](https://archive.org/details/skorowidzmiejsco11pola)
 
@@ -968,6 +970,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 84. [Berliner Abendpost, 15 IV 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JX5WQTGCYZMB2AFZKKCJA4SUTM5DO7II?issuepage=6) · DE  
    S. 6: skutki wiosennych burz, wśród nich pożar ołtarza w Borzyszkowach. — Odczyt ze skanu · XII 2026
+
+85. [Berlinische Nachrichten, 29 IX 1849](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NAOVWIVQ5D7GZ7DIAC22IWGMK7TMYBOU?issuepage=4) · DE  
+   wiadomość o wojsku, nazwa wsi „Lonken” — Odczyt ze skanu · XII 2026
+
+86. [Vossische Zeitung, Berlin, 29 IX 1849](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4VCPM7JFYQS6KXU3SM3FVE3KJCCFEFTK?issuepage=5) · DE  
+   obszerniejsza wiadomość o wojsku, nazwa wsi „Lanken” — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
