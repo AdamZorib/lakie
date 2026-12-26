@@ -148,6 +148,14 @@ Usłyszał to żydowski pomocnik sklepowy z Berlina. Gazeta nazwała go tylko P
 
 Tę samą piosenkę, według gazety pieśń stowarzyszeń, śpiewał jeden z oskarżonych o zamieszki w Czersku. 22 kwietnia 1900 roku około trzystu ludzi szło tam do synagogi z okrzykiem „Hepp-Hepp, hurrah!”. Wybito szyby. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_243_260921/page/n1) Co mieli na myśli Franz i Hugo, gazeta nie napisała.
 
+### Strajk w szkole
+
+Jesienią 1906 roku polskie dzieci w Prusach Zachodnich zaczęły strajkować. Nie chciały uczyć się religii po niemiecku. W Łąkiem strajk wybuchł 5 listopada. Zaczął uczeń Borkowski, który przywitał nauczyciela po polsku. Dołączyło sto osób. Na lekcjach religii śpiewano polskie pieśni. Nauczyciel bił dzieci, a po południu zatrzymywał je w szkole od 13 do 17. [74](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf)
+
+Strajk trwał do 11 stycznia 1907 roku. Najdłużej wytrwali Kamiński i Chirek. Za karę mieli chodzić do szkoły dwa lata dłużej. [74](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf)
+
+Opisała to historyczka Lidia Burzyńska-Wentland. Umieszcza Łąkie w powiecie chojnickim, a wieś leżała wtedy w człuchowskim. Chodzi jednak najpewniej o nią. Wśród strajkujących byli też Ginter, Krüger, Prądzyński i Trzebiatowska. [74](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf) Gintrów, Prądzyńskich i Trzebiatowskich znamy z Łąkiego także z innych źródeł.
+
 ### Rubryka z zerem
 
 W 1910 roku urzędnicy pytali o język. Polski podało 739 osób, niemiecki 125. W rubryce „kaszubski” jest zero. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W sąsiedniej Prądzonie było odwrotnie: 414 osób podało kaszubski, a polskiego nikt. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Pięć lat wcześniej zapisano tam 393 osoby z językiem polskim. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Ludzie nie zmienili mowy w pięć lat. Dużo zależało więc pewnie od tego, kto i jak pytał.
@@ -360,6 +368,14 @@ W listopadzie 2020 roku koparka równała skarpę na podwórku obok pomnika. R
 
 Po wojnie granica przesunęła się daleko na zachód. Łąkie przestało być wsią na skraju państwa. W 1954 roku połączono je z Brzeźnem w jedną [gromadę](https://adamzorib.github.io/czarne/slownik.html#gromada). [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1954_012)
 
+### Z gęsią wodę pić
+
+Ksiądz Bernard Sychta zapisywał, jak mówią Kaszubi. Pierwszy tom jego słownika wyszedł w 1967 roku. Z Łąkiego jest tam powiedzenie: „Z tobą gadać, a z gęsią wodę pić”. [69](https://archive.org/details/sychta-sgk/Sychta_SGK_1) Rok później, w drugim tomie, znalazł się żart z imienia: „Józka kluska bez powróska”. [70](https://archive.org/details/sychta-sgk/Sychta_SGK_2) Po polsku podajemy je w naszym przekładzie. Przed wojną szesnastu ojców rodzin nazywało się tu tak samo: Józef Żmuda Trzebiatowski. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/)
+
+Trzech mieszkańców Łąkiego miało to samo nazwisko, więc każdy dostał przezwisko. Jeden był „z wąsem”. [71](https://archive.org/details/sychta-sgk/Sychta_SGK_3) Słownik zachował też nazwy miejsc. Rozległe łąki nazywano Redą, [72](https://archive.org/details/sychta-sgk/Sychta_SGK_4) a jedno z wybudowań Tebowizną. [73](https://archive.org/details/sychta-sgk/Sychta_SGK_5)
+
+Na południu Kaszub opowiadano o dzikiej jachcie, czyli o dzikich łowach. Miały to być dusze myśliwych, którzy za życia polowali w niedzielę do południa. Ludzie raczej je słyszeli, niż widzieli. Słychać było strzały, nawoływania, trąby i szczekanie psów nad lasem. Najczęściej pod Osusznicą, Borzyszkowami, Parszczenicą, Zapceniem, Kruszynem i Łąkiem. [69](https://archive.org/details/sychta-sgk/Sychta_SGK_1)
+
 ### Jeruzalem i Betlejem
 
 Zaraz po Bożym Narodzeniu 2001 roku o osadach napisała gazeta. W Betlejem od trzydziestu lat nikt nie mieszkał. Zostały ruiny. W Jeruzalem z pięciu gospodarstw były już tylko dwa. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783)
@@ -372,9 +388,11 @@ W 2006 roku mieszkańcy odnowili pomnik ze swoich składek. Dopisali tych, kt�
 
 ### Dziś
 
-W 2021 roku w Łąkiem mieszkało 412 osób. [42](https://www.polskawliczbach.pl/wies_Lakie_lipnica_pomorskie) W 1910 roku było ich ponad dwa razy więcej. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Wieś ma teraz własny kościół. [52](https://www.openstreetmap.org/#map=14/54.0286/17.2917) W 2002 roku Cichosz pisał, że zbudowano go niedawno. Budował go syn człowieka, który mieszkał w Łąkiem i długo był kościelnym w Borzyszkowach. Szkoła była już wtedy nieczynna. Dzieci dojeżdżały do Brzeźna. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/)
+W 2021 roku w Łąkiem mieszkało 412 osób, o 69 więcej niż w 2002 roku. [42](https://www.polskawliczbach.pl/wies_Lakie_lipnica_pomorskie) W 1910 roku było ich ponad dwa razy więcej. [25](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Wieś ma teraz własny kościół. [52](https://www.openstreetmap.org/#map=14/54.0286/17.2917) Jest pod wezwaniem Wniebowzięcia Matki Boskiej i należy do parafii w Borzyszkowach. [75](https://diecezja-pelplin.pl/parafie/parafia-pw-swietego-marcina-z-tours-biskupa-i-wyznawcy-w-borzyszkowach/) W 2002 roku Cichosz pisał, że zbudowano go niedawno. Budował go syn człowieka, który mieszkał w Łąkiem i długo był kościelnym w Borzyszkowach. Szkoła była już wtedy nieczynna. Dzieci dojeżdżały do Brzeźna. [48](https://web.archive.org/web/20090616172049/http://www.najigoche.kaszuby.pl:80/artykul/artykul=638,szlacheckie-lakie-czesc-ii/)
 
 Powiatowy wykaz zabytków z lat 2023–2026 wymienia w Łąkiem trzy stare chałupy, dwa domy i stodołę. [56](https://powiatbytowski.pl/files/file_add/download/236_program-opieki-nad-zabytkami-2023-2026.pdf)
+
+Na początku 2020 roku radni gminy Lipnica uchwalili pieniądze dla powiatu na przebudowę dróg. Jedna z nich to prawie dziesięć kilometrów z [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/) przez Łąkie do Borzyszków. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66663) Kiedy ją skończono, nie wiemy.
 
 ### Czego nie wiemy
 
@@ -382,7 +400,7 @@ Nie wiemy, czy w średniowieczu był tu kościół. Nie wiemy dokładnie, kiedy
 
 Historycy spierali się o najstarszy dokument. „Słownik geograficzny” z 1884 roku dał Łąkiemu przywilej z 1354 roku, a ten z 1374 przypisał [Łękini](https://adamzorib.github.io/lekinia/). [26](https://archive.org/details/slownik-5) Ksiądz Panske, który wydał oba dokumenty, uznał odwrotnie. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Idziemy za nim.
 
-Nie wiemy, kogo aresztowano w 1849 roku, dokąd uciekł Petrow i od czego zapaliła się wieś w 1914 roku. Nie wiemy też, czy dzieci z Łąkiego brały udział w strajkach szkolnych w latach 1906–1907. Żadnego śladu nie znaleźliśmy, ale nie przejrzeliśmy wszystkiego.
+Nie wiemy, kogo aresztowano w 1849 roku, dokąd uciekł Petrow i od czego zapaliła się wieś w 1914 roku. Strajk szkolny z 1906 roku znamy tylko z opracowania. Akt i gazet z tamtych lat sami nie czytaliśmy.
 
 ## Kalendarium
 
@@ -428,6 +446,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 VI 1900** — Po święcie strzelców żydowski pomocnik sklepowy zostaje raniony nożem. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_232_260910/page/n4)
 
+**5 XI 1906** — Wybucha strajk szkolny, najpewniej w tym Łąkiem. [74](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf)
+
 **4 VII 1913** — Antonina Szada-Borzyszkowska ratuje tonącego chłopca. [17](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_218_168464/page/n5/mode/1up)
 
 **1914** — Friedrich Lorentz drukuje bajkę z Łąkiego. [20](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
@@ -470,9 +490,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1954** — Łąkie i Brzeźno w jednej gromadzie. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1954_012)
 
+**1967** — Pierwszy tom kaszubskiego słownika Sychty, z powiedzeniem z Łąkiego. [69](https://archive.org/details/sychta-sgk/Sychta_SGK_1)
+
 **28 XII 2001** — Gazeta pisze o Jeruzalem i Betlejem. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783)
 
 **11 XI 2006** — Odnowiony pomnik. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
+
+**II 2020** — Gazeta pisze o pieniądzach na przebudowę drogi przez Łąkie. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66663)
 
 **XI 2020** — Przy pomniku koparka odsłania mogiłę. [40](https://kurierbytowski.com.pl/artykul/w-lakiem-odkryto-ludzkie/1105409)
 
@@ -860,6 +884,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 68. [„Preußische Gesetzsammlung” 1922, nr 28, s. 171–173](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77331289/page/n6) · DE  
    Ustawa z 21 lipca 1922 roku, „Gesetz über die Neuordnung der kommunalen Verfassung und Verwaltung in der Ostmark”. Działa wstecz od 1 lipca 1922 (§ 21, s. 177). S. 173: „Restgemeinden Adl. Briesen und Adl. Lonken” przechodzą do powiatu Rummelsburg. — Odczyt ze skanu · XII 2026
+
+69. [Bernard Sychta, Słownik gwar kaszubskich na tle kultury ludowej, t. 1, Wrocław 1967](https://archive.org/details/sychta-sgk/Sychta_SGK_1) · PL  
+   S. 268: dzika jachta i lista wsi, pod którymi ją słyszano. S. 310: powiedzenie „Z tobu gödac, a z gousu uedo pic (Łąkie)”. — Odczyt ze skanu · XII 2026
+
+70. [Bernard Sychta, Słownik gwar kaszubskich na tle kultury ludowej, t. 2, Wrocław 1968](https://archive.org/details/sychta-sgk/Sychta_SGK_2) · PL  
+   S. 109, hasło Józef: „Żarty z imion: Jóuzka klóuska bez pueuróuska (Łąkie)”. — Odczyt ze skanu · XII 2026
+
+71. [Bernard Sychta, Słownik gwar kaszubskich na tle kultury ludowej, t. 3, Wrocław 1969](https://archive.org/details/sychta-sgk/Sychta_SGK_3) · PL  
+   S. 198, hasło nåzvësko: trzej mieszkańcy Łąkiego o jednym nazwisku i ich przezwiska. — Odczyt ze skanu · XII 2026
+
+72. [Bernard Sychta, Słownik gwar kaszubskich na tle kultury ludowej, t. 4, Wrocław 1970](https://archive.org/details/sychta-sgk/Sychta_SGK_4) · PL  
+   S. 311: „Rëda, nazwa rozległych łąk w Łąkiem w pow. chojnickim”. — Odczyt ze skanu · XII 2026
+
+73. [Bernard Sychta, Słownik gwar kaszubskich na tle kultury ludowej, t. 5, Wrocław 1972](https://archive.org/details/sychta-sgk/Sychta_SGK_5) · PL  
+   S. 338: „Tebowizna, nazwa wybudowania należącego do wsi Łąkie w pow. chojnickim”. — Odczyt ze skanu · XII 2026
+
+74. [L. Burzyńska-Wentland, Strajki dzieci w obronie języka polskiego na Kaszubach w latach 1906–1907, Kancelaria Senatu, Warszawa 2019](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf) · PL  
+   S. 10, 16, 48–49 i 58: strajk w Łąkiem od 5 XI 1906 do 11 I 1907, sto osób, siedem nazwisk, kary. Autorka zalicza Łąkie do powiatu chojnickiego i korzysta z akt landrata w Chojnicach oraz „Gazety Grudziądzkiej”. Akt i gazety sami nie czytaliśmy. — Opracowanie wtórne · odczyt XII 2026
+
+75. [Diecezja Pelplińska, parafia św. Marcina w Borzyszkowach](https://diecezja-pelplin.pl/parafie/parafia-pw-swietego-marcina-z-tours-biskupa-i-wyznawcy-w-borzyszkowach/) · PL  
+   Kościół filialny: Wniebowzięcia Najświętszej Maryi Panny, Łąkie. Do parafii należą Gliśno, Łąkie, Ostrowite, Prądzona i Wojsk. — Sprawdzono ze źródłem · XII 2026
+
+76. [Głos Dziennik Pomorza, 6 II 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66663) · PL  
+   S. 11: rada gminy Lipnica daje powiatowi pieniądze na drogi, w tym na prawie dziesięć kilometrów Brzeźno Szlacheckie – Łąkie – Borzyszkowy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
