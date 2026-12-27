@@ -138,6 +138,10 @@ Ksiądz Welnitz z [Przechlewa](https://adamzorib.github.io/przechlewo/) i inni 
 
 Komisja parlamentu przyznała, że długa droga utrudnia głosowanie i wpływa na wynik. Zaproponowała jednak uznać wybór za ważny. O okręgach chciała tylko zawiadomić rząd pruski. [61](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) Co było dalej, nie wiemy.
 
+### Na buraki do Saksonii
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Łąkiego jeździło 75 osób na 838 mieszkańców, czyli co jedenasta. [92](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ### Ziemia kowala
 
 Gospodarze z Łąkiego mieli wspólną ziemię: grunt kowala i bagno zwane Knasterbruch. Każdy miał w nich udział. Około 1890 roku ziemię podzielono, a udziały spłacono. [79](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) [80](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2YJSXGLWHMYTZZU7XBZ3LBP37OYY7QR?issuepage=15)
@@ -1001,6 +1005,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [Dziennik Bydgoski, 2 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39175_186351/page/n8) · PL  
    S. 9: roboty publiczne w powiecie chojnickim, w tym droga Brzeźno, Łąkie, Borzyszkowy i osuszanie łąk. — Odczyt ze skanu · XII 2026
+
+92. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Lonken, 838 mieszkańców, 75 wyjeżdżających, 8,9 procent. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
