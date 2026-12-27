@@ -8,7 +8,9 @@ Krzyżacy dali tę wieś jednemu człowiekowi. Dwieście lat później dzieliło
 
 ### Korzec owsa
 
-W listopadzie 1374 roku wielki mistrz Winrich von Kniprode był w Bytowie. Dał tam „wiernemu” Petzemu von der Bryse dobra Lancke. Petze miał za to stawać w zbroi na każdą wyprawę i pomagać przy budowie zamków. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+8 listopada 1374 roku wielki mistrz Winrich von Kniprode był w Bytowie. Dał tam „wiernemu” Petzemu von der Bryse dobra Lancke. Petze miał za to stawać w zbroi na każdą wyprawę i pomagać przy budowie zamków. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-107)
 
 Zwykle należało się też zboże od pługa. Tu Krzyżacy ustąpili. „Bo rola jest tam licha”, czytamy w dokumencie. Wystarczy korzec owsa od każdego zajętego [łanu](https://adamzorib.github.io/czarne/slownik.html#lan). Do tego funt wosku i jeden fenig koloński albo pięć pruskich, co roku na świętego Marcina. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -170,7 +172,7 @@ Tę samą piosenkę, według gazety pieśń stowarzyszeń, śpiewał jeden z os
 
 ### Strajk w szkole
 
-Jesienią 1906 roku polskie dzieci w Prusach Zachodnich zaczęły strajkować. Nie chciały uczyć się religii po niemiecku. W Łąkiem strajk wybuchł 5 listopada. Zaczął uczeń Borkowski, który przywitał nauczyciela po polsku. Dołączyło sto osób. Na lekcjach religii śpiewano polskie pieśni. Nauczyciel bił dzieci, a po południu zatrzymywał je w szkole od 13 do 17. [74](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf)
+Jesienią 1906 roku polskie dzieci w Prusach Zachodnich zaczęły strajkować. Nie chciały uczyć się religii po niemiecku. W Łąkiem strajk wybuchł 5 listopada. Zaczął uczeń Borkowski, który przywitał nauczyciela po polsku. Dołączyło sto osób. Na lekcjach religii śpiewano polskie pieśni. Nauczyciel Ciechanowski bił dzieci, a po południu zatrzymywał je w szkole od 13 do 17. [74](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf)
 
 Strajk trwał do 11 stycznia 1907 roku. Najdłużej wytrwali Kamiński i Chirek. Za karę mieli chodzić do szkoły dwa lata dłużej. [74](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf)
 
@@ -304,7 +306,7 @@ Wyrok gazeta podała dopiero w marcu 1926 roku. Pięć dni aresztu i 18 tysi�
 
 W 1926 roku, już w Polsce, wieś postawiła pomnik 32 mieszkańcom, którzy zginęli na pierwszej wojnie. Służyli w niemieckim wojsku. Wymyślił to Stanisław Karpus, kierownik szkoły. Miał najwyżej 22 lata. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
 
-Poświęcono go w lipcu. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470) Dokładnego dnia nie znamy. Gazeta opisała uroczystość 23 lipca. Od południa przybywały delegacje z okolicznych parafii. Pomnik poświęcił ksiądz Tychnowski z Borzyszków. Mówił nauczyciel Molski. „Matki, wdowy i sieroty do głębi były wzruszone a tu i ówdzie odezwał się szloch”. Grała miejscowa orkiestra, śpiewały dzieci. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470)
+Poświęcono go w lipcu. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470) Dzień nie jest pewny. Andrzej Szutowicz, który badał dzieje pomnika, uważa, że był to najpewniej 22 lipca. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) [104](https://ibytow.pl/pl/11_wiadomosci/27103_w-lakiem-wyczytali-nazwiska-poleglych-pomnik-ma-sto-lat.html) Gazeta opisała uroczystość 23 lipca. Od południa przybywały delegacje z okolicznych parafii. Pomnik poświęcił ksiądz Tychnowski z Borzyszków. Mówił nauczyciel Molski. „Matki, wdowy i sieroty do głębi były wzruszone a tu i ówdzie odezwał się szloch”. Grała miejscowa orkiestra, śpiewały dzieci. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470)
 
 ![„Ta zapadła wiosczyna”](assets/b_1926_pomnik.webp)
 
@@ -424,9 +426,39 @@ Zaraz po Bożym Narodzeniu 2001 roku o osadach napisała gazeta. W Betlejem o
 
 Mieszkańcy nie lubili tej nazwy. Woleli mówić, że mieszkają na Wybudowaniu w Łąkiem. Jedna opowieść mówiła, że ktoś zobaczył kiedyś w śniegu paśnik dla zwierząt i pomyślał o stajence. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71783) Obie nazwy, zapisane po polsku, są już na mapie z 1939 roku. [51](http://igrek.amzp.pl/TK25_1969)
 
+W grudniu 2024 roku przez Betlejem i Jeruzalem przejechała mikołajkowa wyprawa samochodów terenowych z Bytowa. Było ich 47, a w nich około 150 osób. Tego samego dnia odwiedzili też Bydgoszcz i Katarzynki. Nie wyjechali przy tym z powiatu bytowskiego. [95](https://ibytow.pl/pl/19_wiadomosci-z-regionu/678_bytow/16838_z-bytowa-do-jeruzalem-offroadowa-wyprawa-mikolajkowa-.html)
+
 ### Nowy kamień
 
 W 2006 roku mieszkańcy odnowili pomnik ze swoich składek. Dopisali tych, którzy zginęli w drugiej wojnie. Odsłonięto go 11 listopada. Przyniesiono też stary sztandar wojaków z Borzyszków. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) Najpewniej to z nim wojacy szli przez wieś w lipcu 1926 roku. [29](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_166_266470) W niszy stoi Matka Boska. Brzóz już nie ma. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
+
+### Garnki, grzechotki i pianista
+
+Jesienią 2020 roku skończono w Łąkiem budowę sali wiejskiej. [96](https://ibytow.pl/pl/11_wiadomosci/2986_nowa-sala-wiejska-w-lakiem-zdjecia-.html) Otwarto ją uroczyście 10 lipca 2021 roku. [97](https://ibytow.pl/pl/19_wiadomosci-z-regionu/683_lipnica/4470_oficjalnie-otwarcie-sali-wiejskiej-w-lakiem.html)
+
+W tej sali, na ulicach i nad jeziorem odbywa się w sierpniu festiwal „LAKIE ŁĄCZÉ”. Wymyśliła go pianistka, która mieszka w Brukseli, a latem przyjeżdżała w te strony. [99](https://ibytow.pl/pl/19_wiadomosci-z-regionu/683_lipnica/20458_od-piatku-kultura-laczy-w-lakiem-czas-na-festiwal.html) Wstęp jest bezpłatny, a większość artystów występuje za darmo. Czwarty festiwal zaczął się 9 sierpnia 2024 roku. Zaproszono na paradę przez całą wieś. Kto nie miał instrumentu, mógł wziąć garnek, grzechotkę albo dzwonek. W programie byli też śpiewak z Demokratycznej Republiki Konga i kaszubska potańcówka. [98](https://ibytow.pl/pl/14_kultura/14914_rusza-tegoroczna-edycja-festiwalu-lakie---lacz-zapowiedz-.html)
+
+Na 1 sierpnia 2025 roku zapowiedziano bardzo znanego artystę. Nazwiska nie podano. [99](https://ibytow.pl/pl/19_wiadomosci-z-regionu/683_lipnica/20458_od-piatku-kultura-laczy-w-lakiem-czas-na-festiwal.html) Organizatorzy bali się tłumów. Zdradzili je dopiero po siódmej wieczorem, mniej niż godzinę przed koncertem. W sali wiejskiej miał zagrać pianista jazzowy Leszek Możdżer. [100](https://ibytow.pl/pl/14_kultura/20519_leszek-mozdzer-wystepuje-dzis-w-lakiem.html)
+
+W 2026 roku festiwal odbył się także w [Brzeźnie Szlacheckim](https://adamzorib.github.io/brzezno-szlacheckie/) i w Lipnicy. W Łąkiem dzieci wysłuchały kaszubskiej opowieści. Potem narysowały ją razem na arkuszu, który miał ponad sześć metrów długości. [101](https://ibytow.pl/pl/11_wiadomosci/25547_lakie-polaczylo-ludzi-przez-kulture-dzis-final-festiwalu.html)
+
+### Jednym głosem
+
+W 1920 roku wieś pokłóciła się o sołtysa. W czerwcu 2024 roku nie miała go wcale. Poprzednia sołtys zrezygnowała. Zgłosił się jeden kandydat, ale mieszkańcy go nie poparli. Gazeta internetowa napisała, że wieś jest podzielona. Niewiele wcześniej były radny przegrał wybory do rady jednym głosem. Zebranie w sprawie sołtysa miało się odbyć jeszcze raz, 1 lipca. [93](https://ibytow.pl/pl/19_wiadomosci-z-regionu/683_lipnica/14059_podzielone-lakie-nie-ma-soltysa-kolejna-proba-1-lipca.html)
+
+Tym razem kandydatów było trzech. Dostali prawie tyle samo głosów. Zwycięzca miał o jeden więcej. Zanim się zgłosił, wahał się przez tydzień. Zdecydował się, gdy przypomniał sobie książkę greckiego filozofa Platona. Jest w niej, mówił, że nie wolno uchylać się od służby publicznej. O wygranej powiedział: „W pierwszym momencie byłem przestraszony. Miałem nadzieję, że inny z kandydatów zwycięży”. [94](https://ibytow.pl/pl/11_wiadomosci/14515_soltys-organista-drazkowski-przejmuje-wladze-we-wsi-lakie.html)
+
+Nowy sołtys prowadzi gospodarstwo, a w niedziele gra na organach w kościele. [94](https://ibytow.pl/pl/11_wiadomosci/14515_soltys-organista-drazkowski-przejmuje-wladze-we-wsi-lakie.html)
+
+### Spór o rezerwat
+
+Klub Przyrodników ułożył listę miejsc, które jego zdaniem warto chronić. Trafiło na nią jezioro Piaszno koło Łąkiego, a także Jezioro Kiedrowickie. Mieszkańcy napisali apel. Nie byli przeciw ochronie przyrody. Bali się jednak, że w rezerwacie nie będzie wolno korzystać z jezior tak jak dotąd. [102](https://ibytow.pl/pl/11_wiadomosci/21667_rezerwaty-nie-powstana-w-kiedrowicach-i-lakiem-borowy-mlyn-wciaz-na-liscie.html) Jesienią 2025 roku urząd ochrony środowiska w Gdańsku ogłosił, że sprawdził oba jeziora i rezerwatów tam nie będzie. Dodał, że na prywatnej ziemi nie można ich tworzyć bez zgody właściciela. [103](https://www.gov.pl/web/rdos-gdansk/komunikat-rdos-w-zwiazku-z-doniesieniami-medialnymi-na-temat-powolywania-nowych-rezerwatow-z-tzw-shadow-list) Przewodniczący rady gminy nie był przekonany. „Dla mnie to pismo jest nierzetelne”, powiedział o odpowiedzi, którą urząd przysłał gminie. [102](https://ibytow.pl/pl/11_wiadomosci/21667_rezerwaty-nie-powstana-w-kiedrowicach-i-lakiem-borowy-mlyn-wciaz-na-liscie.html)
+
+### Trzydzieści dwa nazwiska
+
+W sobotę 7 listopada 2026 roku wieś obchodziła stulecie pomnika. Najpierw była msza. Potem przy pomniku odczytano nazwiska trzydziestu dwóch poległych. Niektórzy usłyszeli wśród nich nazwiska swoich krewnych. Rodziny przekazały stare fotografie z podpisami na odwrocie. [104](https://ibytow.pl/pl/11_wiadomosci/27103_w-lakiem-wyczytali-nazwiska-poleglych-pomnik-ma-sto-lat.html)
+
+Zaproszono też 86-letnią kobietę, która urodziła się w Łąkiem i chodziła tu do szkoły. O wojnie i o krewnych opowiadał jej ojciec. „Tata wspominał często, a ja bardzo słuchałam, bo to mnie bardzo ciekawiło”, powiedziała. [104](https://ibytow.pl/pl/11_wiadomosci/27103_w-lakiem-wyczytali-nazwiska-poleglych-pomnik-ma-sto-lat.html)
 
 ### Dziś
 
@@ -448,7 +480,7 @@ Nie wiemy, czy wojsko z 1849 roku weszło do Łąkiego, czy do Łękini, doką
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**XI 1374** — Petze von der Bryse dostaje dobra Lancke. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**8 XI 1374** — Petze von der Bryse dostaje dobra Lancke. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **1492** — Wieś ma wozić zboże do młyna w Borowym Młynie. [50](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -551,6 +583,16 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 XI 2006** — Odnowiony pomnik. [30](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf)
 
 **XI 2020** — Przy pomniku koparka odsłania mogiłę. [40](https://kurierbytowski.com.pl/artykul/w-lakiem-odkryto-ludzkie/1105409)
+
+**10 VII 2021** — Uroczyste otwarcie sali wiejskiej. [97](https://ibytow.pl/pl/19_wiadomosci-z-regionu/683_lipnica/4470_oficjalnie-otwarcie-sali-wiejskiej-w-lakiem.html)
+
+**VII 2024** — Wieś wybiera sołtysa jednym głosem. [94](https://ibytow.pl/pl/11_wiadomosci/14515_soltys-organista-drazkowski-przejmuje-wladze-we-wsi-lakie.html)
+
+**1 VIII 2025** — Festiwal zapowiada koncert Leszka Możdżera, niecałą godzinę wcześniej. [100](https://ibytow.pl/pl/14_kultura/20519_leszek-mozdzer-wystepuje-dzis-w-lakiem.html)
+
+**X 2025** — Urząd ogłasza, że nad jeziorem Piaszno nie będzie rezerwatu. [103](https://www.gov.pl/web/rdos-gdansk/komunikat-rdos-w-zwiazku-z-doniesieniami-medialnymi-na-temat-powolywania-nowych-rezerwatow-z-tzw-shadow-list)
+
+**7 XI 2026** — Sto lat pomnika. [104](https://ibytow.pl/pl/11_wiadomosci/27103_w-lakiem-wyczytali-nazwiska-poleglych-pomnik-ma-sto-lat.html)
 
 ## Liczby, nazwy, osoby
 
@@ -734,7 +776,7 @@ Zur Familienforschung (1910): katholische Pfarrei Borczyskowo, evangelische Pfar
 Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
 
 1. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
-   Nr 107, s. 121 (obraz 143): Bytów, listopad 1374. Winrich von Kniprode daje Petzemu von der Bryse „das gut zcur Lancke” na prawie chełmińskim, z prawem patronatu. Nr 48: osobny przywilej Łękini z 1354. — Odczyt ze skanu · XII 2026
+   Nr 107, s. 121 (obraz 143): Bytów, środa przed św. Marcinem 1374, czyli 8 XI; wydawca dał 15 XI ze znakiem zapytania. Winrich von Kniprode daje Petzemu von der Bryse „das gut zcur Lancke” na prawie chełmińskim, z prawem patronatu. Nr 48: osobny przywilej Łękini z 1354. — Odczyt ze skanu · XII 2026
 
 2. [Przywilej Zygmunta Augusta dla Prądzony, Brzeźna, Łąkiego i Ostrowitego, w: K. Kościński, Parafia borzyszkowska, Roczniki Towarzystwa Naukowego w Toruniu, R. 12, 1905](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) · ŁAC  
    S. 409–412 (obrazy 287–290): stare dokumenty przepadły w wojnach, król daje nowy. S. 412: Jakub Smuda-Trzebiatowski z Łąkiego pokazał go ks. Borkowi w 1765. — Odczyt ze skanu · XII 2026
@@ -809,7 +851,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 54–55 (obrazy n63–n64), nr 52: 865 osób, 739 z językiem polskim, kaszubskiego nie zapisano. Nr 69: Prondzonna, 414 osób z językiem kaszubskim, polskiego nie zapisano. — Odczyt ze skanu · XII 2026
 
 26. [Słownik geograficzny Królestwa Polskiego, t. V, 1884](https://archive.org/details/slownik-5) · PL  
-   S. 634–635, hasła Łąki 2) i jezioro Łąki: szlachecka wieś nad jeziorem, 69 domów, 542 katolików, 119 ewangelików; przywilej z 1354 przypisany tej wsi (Panske: Łękinia). — Tekst rozpoznany maszynowo · XII 2026
+   S. 634–636, hasła Łąki 2), jezioro Łąki i Łąkie 3), czyli Łękinia, z przywilejem z 1374 roku: szlachecka wieś nad jeziorem, 69 domów, 542 katolików, 119 ewangelików; przywilej z 1354 przypisany tej wsi (Panske: Łękinia). — Tekst rozpoznany maszynowo · XII 2026
 
 27. [Marian Fryda, Jak w 1920 r. obierano sołtysa w Łąkiem, czyli o trudnych początkach samorządności na Gochach po I wojnie światowej, „Zeszyty Chojnickie” nr 32, 2016](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf) · PL  
    S. 273–288: spór o sołtysa 1920–1921 na podstawie akt Archiwum Państwowego w Koszalinie (Gemeinde Lonken, sygn. 21), pełne teksty protokołów, protestu wsi i listów sołtysa Gintra — Sprawdzono ze źródłem · XII 2026
@@ -1009,6 +1051,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 92. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI, powiat człuchowski: Lonken, 838 mieszkańców, 75 wyjeżdżających, 8,9 procent. — Odczyt ze skanu · XII 2026
 
+93. [iBytów, 24 VI 2024](https://ibytow.pl/pl/19_wiadomosci-z-regionu/683_lipnica/14059_podzielone-lakie-nie-ma-soltysa-kolejna-proba-1-lipca.html) · PL  
+   Łąkie bez sołtysa: rezygnacja, jeden kandydat bez poparcia, następna próba 1 lipca. — Strona internetowa · XII 2026
+
+94. [iBytów, 17 VII 2024](https://ibytow.pl/pl/11_wiadomosci/14515_soltys-organista-drazkowski-przejmuje-wladze-we-wsi-lakie.html) · PL  
+   Trzech kandydatów i wybór jednym głosem. Rozmowa z nowym sołtysem. — Strona internetowa · XII 2026
+
+95. [iBytów, 8 XII 2024](https://ibytow.pl/pl/19_wiadomosci-z-regionu/678_bytow/16838_z-bytowa-do-jeruzalem-offroadowa-wyprawa-mikolajkowa-.html) · PL  
+   Mikołajkowa wyprawa samochodów terenowych do Betlejem, Jeruzalem, Bydgoszczy i Katarzynek. — Strona internetowa · XII 2026
+
+96. [iBytów, 28 XI 2020](https://ibytow.pl/pl/11_wiadomosci/2986_nowa-sala-wiejska-w-lakiem-zdjecia-.html) · PL  
+   Koniec budowy sali wiejskiej w Łąkiem. — Strona internetowa · XII 2026
+
+97. [iBytów, 13 VII 2021](https://ibytow.pl/pl/19_wiadomosci-z-regionu/683_lipnica/4470_oficjalnie-otwarcie-sali-wiejskiej-w-lakiem.html) · PL  
+   Uroczyste otwarcie sali wiejskiej w sobotę 10 lipca. — Strona internetowa · XII 2026
+
+98. [iBytów, 9 VIII 2024](https://ibytow.pl/pl/14_kultura/14914_rusza-tegoroczna-edycja-festiwalu-lakie---lacz-zapowiedz-.html) · PL  
+   Zapowiedź czwartego festiwalu „LAKIE ŁĄCZÉ”: parada, koncerty, kaszubska potańcówka. — Strona internetowa · XII 2026
+
+99. [iBytów, 30 VII 2025](https://ibytow.pl/pl/19_wiadomosci-z-regionu/683_lipnica/20458_od-piatku-kultura-laczy-w-lakiem-czas-na-festiwal.html) · PL  
+   Zapowiedź piątego festiwalu i rozmowa z pianistką, która go wymyśliła. — Strona internetowa · XII 2026
+
+100. [iBytów, 1 VIII 2025](https://ibytow.pl/pl/14_kultura/20519_leszek-mozdzer-wystepuje-dzis-w-lakiem.html) · PL  
+   Organizatorzy ujawniają nazwisko artysty kilkadziesiąt minut przed koncertem. — Strona internetowa · XII 2026
+
+101. [iBytów, 9 VIII 2026](https://ibytow.pl/pl/11_wiadomosci/25547_lakie-polaczylo-ludzi-przez-kulture-dzis-final-festiwalu.html) · PL  
+   Relacja z szóstego festiwalu w Łąkiem, Brzeźnie Szlacheckim i Lipnicy. — Strona internetowa · XII 2026
+
+102. [iBytów, 27 X 2025](https://ibytow.pl/pl/11_wiadomosci/21667_rezerwaty-nie-powstana-w-kiedrowicach-i-lakiem-borowy-mlyn-wciaz-na-liscie.html) · PL  
+   Jeziora Kiedrowickie i Piaszno: apel mieszkańców, odpowiedź urzędu z Gdańska i głosy z rady gminy. — Strona internetowa · XII 2026
+
+103. [Regionalna Dyrekcja Ochrony Środowiska w Gdańsku, komunikat, 23 X 2025](https://www.gov.pl/web/rdos-gdansk/komunikat-rdos-w-zwiazku-z-doniesieniami-medialnymi-na-temat-powolywania-nowych-rezerwatow-z-tzw-shadow-list) · PL  
+   Jezioro Kiedrowickie i Piaszno z opinią negatywną, dalszych prac nad rezerwatami nie będzie. — Strona internetowa · XII 2026
+
+104. [iBytów, 8 XI 2026](https://ibytow.pl/pl/11_wiadomosci/27103_w-lakiem-wyczytali-nazwiska-poleglych-pomnik-ma-sto-lat.html) · PL  
+   Stulecie pomnika 7 listopada 2026 roku. Data odsłonięcia według Andrzeja Szutowicza. — Strona internetowa · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Część gazet czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O latach 1945–2000 wiemy bardzo mało.
+**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Część gazet czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O latach 1945–2000 wiemy bardzo mało.**Jak zacytować** · A. Birosz, Kronika Łąkiego, w: Ziemia Czarne, https://adamzorib.github.io/lakie/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
