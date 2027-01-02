@@ -150,6 +150,16 @@ Gospodarze z Łąkiego mieli wspólną ziemię: grunt kowala i bagno zwane Kna
 
 Calixtus von Zmuda-Trzebiatowski miał dostać 87 marek. [80](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2YJSXGLWHMYTZZU7XBZ3LBP37OYY7QR?issuepage=15) Na Leona Puttkammera przypadało 225 marek. [79](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) Urząd ogłaszał te sumy w gazecie, bo na gospodarstwach ciążyły długi i o pieniądze mogli upomnieć się wierzyciele. Kto był wtedy kowalem i co się z nim stało, nie wiemy.
 
+### Ginter na wiecu
+
+22 maja 1898 roku Polacy z powiatu zebrali się w Lipnicy na wiecu przed wyborami do parlamentu Niemiec. Przewodniczył ksiądz Sucharski z Borzyszków. Jednym z dwóch ławników, którzy mu pomagali, był Augustyn Ginter z Łąkiego. Na wygraną nie bardzo liczono. Oddane kartki miały pokazać, „że i tu jeszcze żyjemy”. [105](https://polona.pl/preview/1b0ea33d-41d8-48bc-ae1a-1e8b865ce642) Wiec opisuje też kronika [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/#wiec1898).
+
+### Poświęcenie bez księdza
+
+W sierpniu 1899 roku gazeta z Poznania opisała otwarcie nowej szkoły katolickiej w powiecie człuchowskim. Podała tylko litery: „we wsi Ł. w parafii B.”. Chodzi najpewniej o Łąkie. Należało do parafii Borzyszkowy, a jeden z gości był z niedalekiego Bytowa. To jednak tylko nasz wniosek.
+
+Dzieci poszły z chorągwią ze starej szkoły do nowej. Szli z nimi nauczyciele, dwaj inspektorzy szkolni, dozór szkolny, leśniczy, piwowar i księgarz z Bytowa. Gazeta wyliczyła, który z gości był ewangelikiem. Były trzy przemowy, ale żadnego katolickiego księdza. Księży zaproszono podobno kilka godzin wcześniej i nie zdążyli przyjechać. Gazeta napisała więc „poświęcenie” w cudzysłowie. [106](https://polona.pl/preview/aec69eda-79ab-4f34-879b-6c258e21ab7f) To głos polskiej strony. Drugiej relacji nie znamy.
+
 ### Pieniądze na kaplicę
 
 W 1895 roku mieszkało w Łąkiem 209 ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) W kwietniu 1899 roku gazeta wymieniła dary dla kościołów na Pomorzu. Pani Puttkammer z Łąkiego dała kościołowi w Tuchomiu dwa wazony na ołtarz z bukietami. [62](https://archive.org/details/jbc.bj.uj.edu.pl.0165_NDIGCZAS042923_110126530/page/n1)
@@ -177,6 +187,12 @@ Jesienią 1906 roku polskie dzieci w Prusach Zachodnich zaczęły strajkować.
 Strajk trwał do 11 stycznia 1907 roku. Najdłużej wytrwali Kamiński i Chirek. Za karę mieli chodzić do szkoły dwa lata dłużej. [74](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf)
 
 Opisała to historyczka Lidia Burzyńska-Wentland. Umieszcza Łąkie w powiecie chojnickim, a wieś leżała wtedy w człuchowskim. Chodzi jednak najpewniej o nią. Wśród strajkujących byli też Ginter, Krüger, Prądzyński i Trzebiatowska. [74](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf) Gintrów, Prądzyńskich i Trzebiatowskich znamy z Łąkiego także z innych źródeł.
+
+### Ławnik z Prądzony
+
+Strajkowały też dzieci w sąsiedniej Prądzonie. Jan Głodowski był tam ławnikiem, czyli pomagał sołtysowi rządzić gminą. Podpisał protest przeciw nauce religii po niemiecku, a jego dzieci brały udział w strajku. Urząd zawiesił go i chciał odebrać mu stanowisko. Zapadła w tej sprawie uchwała z 22 marca 1907 roku. [107](https://polona.pl/preview/aba18ffb-0cc2-479a-a6fb-7591a8b83bcb)
+
+8 sierpnia starostwo w Człuchowie zmieniło zdanie. Cofnęło zawieszenie, ale kazało Głodowskiemu zapłacić 9 marek kary w ciągu dwóch tygodni. Zagroziło, że jeżeli znowu poprze „wrogie państwu dążności”, wytoczy mu nową sprawę o usunięcie ze stanowiska. Pismo podpisał zastępca landrata, asesor Rother. Wydrukował je po polsku „Dziennik Poznański”. [107](https://polona.pl/preview/aba18ffb-0cc2-479a-a6fb-7591a8b83bcb) Czy Głodowski zapłacił, nie wiemy.
 
 ### Rubryka z zerem
 
@@ -518,11 +534,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XII 1890** — Łąkie głosuje w Brzeźnie Szlacheckim. [61](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
 
+**22 V 1898** — Augustyn Ginter pomaga prowadzić polski wiec w Lipnicy. [105](https://polona.pl/preview/1b0ea33d-41d8-48bc-ae1a-1e8b865ce642)
+
+**VIII 1899** — Gazeta opisuje poświęcenie nowej szkoły „we wsi Ł.”, najpewniej w Łąkiem. [106](https://polona.pl/preview/aec69eda-79ab-4f34-879b-6c258e21ab7f)
+
 **X 1899** — 3000 marek na budowę kaplicy ewangelickiej. [63](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_252_259496/page/n2)
 
 **5 VI 1900** — Po święcie strzelców żydowski pomocnik sklepowy zostaje raniony nożem. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_232_260910/page/n4)
 
 **5 XI 1906** — Wybucha strajk szkolny, najpewniej w tym Łąkiem. [74](https://www.senat.gov.pl/gfx/senat/pl/senatekspertyzy/5269/plik/oe-275_internet.pdf)
+
+**8 VIII 1907** — Ławnik Głodowski z Prądzony ma zapłacić 9 marek za protest i strajk dzieci. [107](https://polona.pl/preview/aba18ffb-0cc2-479a-a6fb-7591a8b83bcb)
 
 **4 VII 1913** — Antonina Szada-Borzyszkowska ratuje tonącego chłopca. [17](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_218_168464/page/n5/mode/1up)
 
@@ -1086,6 +1108,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 104. [iBytów, 8 XI 2026](https://ibytow.pl/pl/11_wiadomosci/27103_w-lakiem-wyczytali-nazwiska-poleglych-pomnik-ma-sto-lat.html) · PL  
    Stulecie pomnika 7 listopada 2026 roku. Data odsłonięcia według Andrzeja Szutowicza. — Strona internetowa · XII 2026
+
+105. [„Pielgrzym”, Pelplin, 26 V 1898](https://polona.pl/preview/1b0ea33d-41d8-48bc-ae1a-1e8b865ce642) · PL  
+   S. 2, „Wiec wyborczy w Lipienicach” z 22 maja: przewodniczący, ławnicy i nowy polski komitet wyborczy powiatu człuchowskiego. — Odczyt ze skanu · I 2027
+
+106. [„Wielkopolanin”, Poznań, 26 VIII 1899](https://polona.pl/preview/aec69eda-79ab-4f34-879b-6c258e21ab7f) · PL  
+   S. 3, „Z Człuchowskiego”: poświęcenie nowej szkoły katolickiej „we wsi Ł. w parafii B.”. — Odczyt ze skanu · I 2027
+
+107. [„Dziennik Poznański”, 1 IX 1907](https://polona.pl/preview/aba18ffb-0cc2-479a-a6fb-7591a8b83bcb) · PL  
+   S. 2, „Dokumenta prusko-kaszubskie”: pismo starostwa w Człuchowie z 8 VIII 1907 do ławnika Jana Głodowskiego w Prądzonie, w tłumaczeniu gazety. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 
