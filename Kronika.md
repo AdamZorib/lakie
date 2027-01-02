@@ -605,7 +605,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1753 | 245 | 21 luteranów i 4 Żydów. Spis parafii. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) |
 | 1772 | 96 | Pierwszy pruski spis, pewnie niepełny. [5](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=139) |
 | 1867 | 726 | Spis pruski. [21](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
-| 1871 | 752 | 503 katolików, 241 ewangelików, 8 osób wyznania żydowskiego. [21](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
+| 1871 | 752 | 87 domów. 503 katolików, 241 ewangelików, 8 osób wyznania żydowskiego. [21](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
 | 1885 | 838 | 565 katolików, 252 ewangelików, 21 osób wyznania żydowskiego. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=175) |
 | 1895 | 838 | Tyle samo co dziesięć lat wcześniej, ale 613 katolików i 209 ewangelików. [23](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 812 | 692 katolików, 117 ewangelików i 3 Żydów. Język polski podało 665 osób, niemiecki 147. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
